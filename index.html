@@ -44,7 +44,7 @@
           <a class="button" href="#guide">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <a class="button donate" href="https://paypal.me/waynesteiner1" rel="noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg> Donate with PayPal <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
-        <a class="edition" href="#updates">What’s new in <strong>v1.11.0</strong></a>
+        <a class="edition" href="#updates">What’s new in <strong>v1.12.0</strong></a>
       </div>
     </div>
     <section class="wrap gallery" id="screenshots" aria-labelledby="screens-title">
@@ -167,16 +167,21 @@
       <article>
         <section id="guide">
           <h2>Getting started</h2>
-          <p class="lead">Join at any level. Quicktrail reads your current quests and remembers your choices for each character.</p>
+          <p class="lead">Quicktrail is still in testing. There’s no public Quicktrail download yet. If you already have the Quicktrail ZIP, follow these steps.</p>
           <ol class="steps">
             <li>
-              <h3>Install the addon</h3>
-              <p>Close WoW and extract the Quicktrail ZIP into your Forever AddOns folder. From the World of Warcraft folder, check that the file is here.</p>
+              <h3>Install QuestieDB for Forever</h3>
+              <p>Quicktrail 1.12 requires <a href="https://www.curseforge.com/wow/addons/questiedb">QuestieDB</a>. Choose <strong>WoW Forever</strong> in CurseForge or download the <a href="https://github.com/Questie/QuestieDB/releases/download/v1.1.15/QuestieDB-1.1.15-Forever.zip">QuestieDB Forever ZIP</a>. QuestieDB runs in the background. The full Questie interface is optional.</p>
+            </li>
+            <li>
+              <h3>Check both addon folders</h3>
+              <p>Close WoW. For a manual install, extract both ZIPs into the same AddOns folder. If you’re upgrading, replace the old Quicktrail folder and keep your saved settings in WTF.</p>
+              <div class="path"><code>_forever_/Interface/AddOns/QuestieDB/QuestieDB_Forever.toc</code></div>
               <div class="path"><code>_forever_/Interface/AddOns/Quicktrail/Quicktrail.toc</code></div>
             </li>
             <li>
               <h3>Choose your route</h3>
-              <p>Enable Quicktrail under <strong>AddOns</strong> at character selection. Log in and pick <strong>Dynamic</strong> or <strong>Speed Run</strong>. Choose whether to get flight alerts, automate quest dialogs, or sell grey junk.</p>
+              <p>Enable <strong>QuestieDB</strong> and <strong>Quicktrail</strong> at character selection. On first login, pick <strong>Dynamic</strong> or <strong>Speed Run</strong>. Choose whether to get flight alerts, automate quest dialogs, or sell grey junk.</p>
             </li>
             <li>
               <h3>Follow the compass</h3>
@@ -230,7 +235,7 @@
           <dl class="commands">
             <div><dt><code>/qtrail</code></dt><dd>Open settings.</dd></div>
             <div><dt><code>/qtrail setup</code></dt><dd>Review this character’s setup.</dd></div>
-            <div><dt><code>/qtrail about</code></dt><dd>Find the version, player guide, and feedback links.</dd></div>
+            <div><dt><code>/qtrail about</code></dt><dd>Check both addon versions and find the player guide and feedback links.</dd></div>
             <div><dt><code>/qtrail dynamic</code></dt><dd>Explore freely while keeping your Speed Run progress.</dd></div>
             <div><dt><code>/qtrail speed</code></dt><dd>Join or resume a Speed Run.</dd></div>
             <div><dt><code>/qtrail bag</code></dt><dd>Switch to the Cozy Sleeping Bag trip or return to leveling.</dd></div>
@@ -254,6 +259,7 @@
         <section id="updates">
           <h2>Updates</h2>
           <dl class="versions">
+            <div><dt>1.12.0</dt><dd><strong>QuestieDB is now required</strong>Install the <a href="#guide">Forever version</a> for quest, item and location updates. Quicktrail keeps your chapter, skips, settings and learned flight paths. Some step numbers have changed.</dd></div>
             <div><dt>1.11.0</dt><dd><strong>About Quicktrail</strong>Find the addon version and copy links to this guide and the feedback page with <code>/qtrail about</code>.</dd></div>
             <div><dt>1.10.1</dt><dd><strong>Flight master checks</strong>Quicktrail remembers known paths per character and checks 65 locations when Forever’s discovery flags are missing or unreliable.</dd></div>
             <div><dt>1.10.0</dt><dd><strong>Character setup</strong>Choose a leveling mode, flight alerts, quest automation, and junk sales on your first login with each character.</dd></div>
@@ -261,7 +267,7 @@
         </section>
         <section id="feedback">
           <h2>Feedback</h2>
-          <p>Found a missing flight path or a quest that sends you in circles? Include the addon version from <code>/qtrail about</code>, your level, faction, zone, and what you expected to happen.</p>
+          <p>Found a missing flight path or a quest that sends you in circles? Include the Quicktrail and QuestieDB versions from <code>/qtrail about</code>, your level, faction, zone, and what you expected to happen.</p>
           <p><strong>Reports are public.</strong> Leave out character names, account details, and saved files. Crop screenshots to remove chat and names.</p>
           <div class="actions">
             <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/issues/new">Send feedback on GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>

@@ -76,12 +76,12 @@ search.addEventListener("input", filterCommands);
 search.parentElement.hidden = false;
 filterCommands();
 
-for (const row of [document.querySelector(".path"), ...commands]) {
+for (const row of [...document.querySelectorAll(".path"), ...commands]) {
   const code = row.querySelector("code");
   const button = document.createElement("button");
   button.className = "copy";
   button.type = "button";
-  button.title = row.classList.contains("path") ? "Copy file path" : "Copy " + code.textContent;
+  button.title = "Copy " + code.textContent;
   button.setAttribute("aria-label", button.title);
   button.innerHTML = '<svg aria-hidden="true"><use href="#copy"/></svg>';
   const icon = button.querySelector("use");

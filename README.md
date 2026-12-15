@@ -1,6 +1,6 @@
 <h1 align="center"><a href="https://elzixindustries.github.io/quicktrail-guide/"><img src="quicktrail.png" width="100%" alt="Quicktrail · Solo leveling for Alliance and Horde in World of Warcraft Forever"></a></h1>
 
-<p align="center"><strong>Free addon for levels 1–60</strong> &nbsp;·&nbsp; Version 1.11.0 &nbsp;·&nbsp; By Elzix Industries</p>
+<p align="center"><strong>Free addon for levels 1–60</strong> &nbsp;·&nbsp; Version 1.12.0 &nbsp;·&nbsp; By Elzix Industries</p>
 <p align="center">
   <a href="https://elzixindustries.github.io/quicktrail-guide/"><strong>Player guide</strong></a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/#screenshots">Screenshots</a> &nbsp;·&nbsp;
@@ -9,7 +9,9 @@
   <a href="https://elzixindustries.github.io/quicktrail-guide/#support">Support Quicktrail</a>
 </p>
 
-Quicktrail shows your next quest, who to talk to, and how far you need to travel. Start with a new character or pick up halfway through a zone. The guide uses your quest log, bags, and completed quests. It runs on its own, with no other addons required.
+Quicktrail shows your next quest, who to talk to, and how far you need to travel. Start with a new character or pick up halfway through a zone. The guide uses your quest log, bags, and completed quests.
+
+**Requires [QuestieDB for WoW Forever](https://www.curseforge.com/wow/addons/questiedb).** It supplies updated quest and location data in the background. The full Questie interface is optional.
 
 ## Choose how you level
 
@@ -27,9 +29,14 @@ Quicktrail shows your next quest, who to talk to, and how far you need to travel
 
 ## Get started
 
-1. Close WoW and extract the addon ZIP into `World of Warcraft/_forever_/Interface/AddOns/`. Check for `Quicktrail/Quicktrail.toc` inside that folder.
-2. Enable **Quicktrail** at character selection. On your first login, pick a mode and choose your flight alerts, quest automation, and junk sale settings.
-3. Select **Start guiding**. Drag the title bar to move the guide. Hold **Shift** to handle a quest dialog or merchant visit yourself.
+Quicktrail is still in testing. There’s no public Quicktrail download yet. If you already have the Quicktrail ZIP, follow these steps.
+
+1. Install **QuestieDB** for your Forever game in [CurseForge](https://www.curseforge.com/wow/addons/questiedb) or download the [QuestieDB Forever ZIP](https://github.com/Questie/QuestieDB/releases/download/v1.1.15/QuestieDB-1.1.15-Forever.zip).
+2. Close WoW. Extract Quicktrail and any manually downloaded dependency into `World of Warcraft/_forever_/Interface/AddOns/`. Check for `Quicktrail/Quicktrail.toc` and `QuestieDB/QuestieDB_Forever.toc` in separate folders.
+3. Enable both addons at character selection. On first login, choose a mode, flight alerts, quest automation and junk sale settings. Select **Start guiding**.
+4. Drag the title bar to move the guide. Hold **Shift** to handle a quest dialog or merchant visit yourself.
+
+When upgrading, replace the old Quicktrail folder. Keep the WTF folder for saved progress and settings. Use `/qtrail about` to check both versions.
 
 This repository hosts the player guide and public feedback tracker. GitHub’s **Download ZIP** here contains the website files. For installation help, see the [player guide](https://elzixindustries.github.io/quicktrail-guide/#guide).
 
@@ -85,6 +92,6 @@ The first banner tells you where to turn in a finished quest. The second shows w
 
 ## Help improve Quicktrail
 
-[Check known issues](https://github.com/elzixindustries/quicktrail-guide/issues) or [report a problem](https://github.com/elzixindustries/quicktrail-guide/issues/new). For a route problem, include your addon version, mode, faction, level, zone, quest, and what happened. **Reports are public.** Leave out account details and saved files. Crop chat and names out of screenshots.
+[Check known issues](https://github.com/elzixindustries/quicktrail-guide/issues) or [report a problem](https://github.com/elzixindustries/quicktrail-guide/issues/new). For a route problem, include the Quicktrail and QuestieDB versions, mode, faction, level, zone, quest, and what happened. **Reports are public.** Leave out account details and saved files. Crop chat and names out of screenshots.
 
 Quicktrail is free for everyone. If it saved you a trip across Azeroth, you can [support future updates through PayPal](https://elzixindustries.github.io/quicktrail-guide/#support).

@@ -8,7 +8,7 @@
 
 **Details for in-game reports**
 
-- Quicktrail version (from /qtrail about)
+- Quicktrail and QuestieDB versions (from /qtrail about)
 - Dynamic or Speed Run
 - Character level and faction
 - Zone, coordinates, and quest name if relevant
