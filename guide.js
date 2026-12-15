@@ -66,7 +66,9 @@ function highlightSection() {
     if (section.getBoundingClientRect().top <= 105) active = i;
   }
   if (Math.ceil(scrollY + innerHeight) >= document.documentElement.scrollHeight) {
-    active = sections.length - 1;
+    // The final sections can share a screen. Keep the requested one highlighted.
+    const target = sections.findIndex(section => section.matches(":target") && section.getBoundingClientRect().top >= 0);
+    active = target < 0 ? sections.length - 1 : target;
   }
   links.forEach((link, i) => {
     if (i === active) link.setAttribute("aria-current", "location");
@@ -74,6 +76,7 @@ function highlightSection() {
   });
 }
 window.addEventListener("scroll", highlightSection, {passive: true});
+window.addEventListener("hashchange", highlightSection);
 window.addEventListener("resize", highlightSection);
 document.addEventListener("toggle", highlightSection, true);
 search.addEventListener("input", highlightSection);

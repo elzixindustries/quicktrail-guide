@@ -313,7 +313,8 @@ footer .wrap { font-size: 14px; padding-block: 30px; flex-wrap: wrap; gap: 13px 
 @media (max-width: 610px) {
   body, .lead { font-size: 16px; }
   .wrap { width: calc(100% - 44px); }
-  .bar nav { justify-content: space-between; }
+  .bar { width: calc(100% - 24px); }
+  .bar nav { justify-content: space-between; flex-wrap: wrap; row-gap: 0; }
   .bar nav a { font-size: clamp(12px, 3.55vw, 14px); }
   .hero { background-size: auto 64%; background-position: 80% top; }
   .hero::before { background: linear-gradient(0deg, #041520 36%, #041520ea 43%, transparent 74%); }
