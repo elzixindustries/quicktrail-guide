@@ -131,7 +131,16 @@ h1 {
   box-shadow: inset 0 0 0 2px #7e561b2e, 0 4px 16px #010a124d;
 }
 .button:hover { color: #211603; background: #ffe6b3; }
-.edition { color: #d5e8e6; text-decoration: none; font-weight: 500; }
+.intro .actions { gap: 14px; }
+.donate {
+  gap: 10px;
+  color: #082521;
+  border-color: #b6f8e9;
+  background: linear-gradient(178deg, #adf4e2, #68d6bd);
+  box-shadow: inset 0 0 0 2px #145f5226, 0 4px 16px #010a124d;
+}
+.donate:hover { color: var(--ink); background: #b6f8e9; }
+.edition { margin-top: 16px; color: #d5e8e6; text-decoration: none; font-size: 15px; font-weight: 500; }
 .edition strong { color: var(--mint); font-weight: 600; }
 .edition:hover { text-decoration: underline; }
 .layout {
@@ -325,6 +334,9 @@ footer .wrap { font-size: 14px; padding-block: 30px; flex-wrap: wrap; gap: 13px 
   .intro p { font-size: 16px; }
   .actions { gap: 17px; font-size: 14px; margin-top: 25px; }
   .button { padding: 10px 16px; gap: 7px; }
+  .intro .actions { gap: 10px; }
+  .intro .button { flex-grow: 1; padding-inline: 12px; }
+  .edition { font-size: 14px; }
   .modes { grid-template-columns: 1fr; }
   .steps li { padding-left: 42px; }
   .steps li::before { width: 27px; height: 27px; font-size: 17px; }
@@ -336,4 +348,9 @@ footer .wrap { font-size: 14px; padding-block: 30px; flex-wrap: wrap; gap: 13px 
   .versions > div { grid-template-columns: 1fr; gap: 8px; }
   section + section { margin-top: 48px; }
   footer .wrap { justify-content: center; }
+}
+@media (max-width: 410px) {
+  .intro .actions { width: 100%; font-size: clamp(13px, 4vw, 14px); }
+  .intro .button { padding-inline: 7px; }
+  .intro .button svg:last-child { display: none; }
 }
