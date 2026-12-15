@@ -2,7 +2,8 @@
 
 <p align="center"><strong>Free addon for levels 1–60</strong> &nbsp;·&nbsp; Version 1.12.0 &nbsp;·&nbsp; By Elzix Industries</p>
 <p align="center">
-  <a href="https://elzixindustries.github.io/quicktrail-guide/"><strong>Player guide</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.12.0/Quicktrail-1.12.0.zip"><strong>Download Quicktrail</strong></a> &nbsp;·&nbsp;
+  <a href="https://elzixindustries.github.io/quicktrail-guide/">Player guide</a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/#updates">Updates</a> &nbsp;·&nbsp;
   <a href="https://github.com/elzixindustries/quicktrail-guide/issues/new">Send feedback</a> &nbsp;·&nbsp;
@@ -29,7 +30,7 @@ Quicktrail shows your next quest, who to talk to, and how far you need to travel
 
 ## Get started
 
-Quicktrail is still in testing. There’s no public Quicktrail download yet. If you already have the Quicktrail ZIP, follow these steps.
+Download **[Quicktrail-1.12.0.zip](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.12.0/Quicktrail-1.12.0.zip)** (1.2 MB) for WoW Forever. You’ll also need QuestieDB.
 
 1. Install **QuestieDB** for your Forever game in [CurseForge](https://www.curseforge.com/wow/addons/questiedb) or download the [QuestieDB Forever ZIP](https://github.com/Questie/QuestieDB/releases/download/v1.1.15/QuestieDB-1.1.15-Forever.zip).
 2. Close WoW. Extract Quicktrail and any manually downloaded dependency into `World of Warcraft/_forever_/Interface/AddOns/`. Check for `Quicktrail/Quicktrail.toc` and `QuestieDB/QuestieDB_Forever.toc` in separate folders.
@@ -38,7 +39,7 @@ Quicktrail is still in testing. There’s no public Quicktrail download yet. If 
 
 When upgrading, replace the old Quicktrail folder. Keep the WTF folder for saved progress and settings. Use `/qtrail about` to check both versions.
 
-This repository hosts the player guide and public feedback tracker. GitHub’s **Download ZIP** here contains the website files. For installation help, see the [player guide](https://elzixindustries.github.io/quicktrail-guide/#guide).
+The [release page](https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.12.0) includes the player download and the [matching addon source, build tools and tests](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.12.0/Quicktrail-1.12.0-source.zip). GitHub’s **Code → Download ZIP** and automatic **Source code** archives contain the guide website. For installation help, see the [player guide](https://elzixindustries.github.io/quicktrail-guide/#guide).
 
 <details>
 <summary><strong>See character setup and the chapter browser</strong></summary>

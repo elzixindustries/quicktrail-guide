@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081822">
-  <meta name="description" content="Explore Quicktrail, a free solo leveling addon for World of Warcraft Forever. See screenshots, choose a route, find flight paths, and look up commands.">
-  <title>Quicktrail — Player guide · Elzix Industries</title>
+  <meta name="description" content="Download Quicktrail, a free solo leveling addon for World of Warcraft Forever. Install it with QuestieDB, choose a route and find nearby flight paths.">
+  <title>Quicktrail — Download and player guide · Elzix Industries</title>
   <link rel="icon" type="image/svg+xml" href="compass.svg">
   <link rel="stylesheet" href="guide.css">
   <script defer src="guide.js"></script>
@@ -13,7 +13,7 @@
 <body id="top">
   <a class="skip" href="#guide">Skip to the player guide</a>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="download-icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
     <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
     <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></symbol>
     <symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
@@ -41,10 +41,13 @@
         <h1>Quicktrail</h1>
         <p>A free solo leveling guide for levels 1–60. Follow a planned route or let your quest log lead the way.</p>
         <div class="actions">
-          <a class="button" href="#guide">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.12.0/Quicktrail-1.12.0.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
           <a class="button donate" href="https://paypal.me/waynesteiner1" rel="noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg> Donate with PayPal <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
-        <a class="edition" href="#updates">What’s new in <strong>v1.12.0</strong></a>
+        <div class="edition" id="download-details">
+          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.12.0">v1.12.0</a> · ZIP · 1.2 MB</span>
+          <a href="#guide">Requires QuestieDB</a>
+        </div>
       </div>
     </div>
     <section class="wrap gallery" id="screenshots" aria-labelledby="screens-title">
@@ -167,11 +170,11 @@
       <article>
         <section id="guide">
           <h2>Getting started</h2>
-          <p class="lead">Quicktrail is still in testing. There’s no public Quicktrail download yet. If you already have the Quicktrail ZIP, follow these steps.</p>
+          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.12.0/Quicktrail-1.12.0.zip">Download Quicktrail 1.12.0</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
           <ol class="steps">
             <li>
               <h3>Install QuestieDB for Forever</h3>
-              <p>Quicktrail 1.12 requires <a href="https://www.curseforge.com/wow/addons/questiedb">QuestieDB</a>. Choose <strong>WoW Forever</strong> in CurseForge or download the <a href="https://github.com/Questie/QuestieDB/releases/download/v1.1.15/QuestieDB-1.1.15-Forever.zip">QuestieDB Forever ZIP</a>. QuestieDB runs in the background. The full Questie interface is optional.</p>
+              <p>Choose <strong>WoW Forever</strong> in CurseForge and install <a href="https://www.curseforge.com/wow/addons/questiedb">QuestieDB</a>, or download the <a href="https://github.com/Questie/QuestieDB/releases/download/v1.1.15/QuestieDB-1.1.15-Forever.zip">QuestieDB Forever ZIP</a>. QuestieDB runs in the background. The full Questie interface is optional.</p>
             </li>
             <li>
               <h3>Check both addon folders</h3>
@@ -258,6 +261,7 @@
         </section>
         <section id="updates">
           <h2>Updates</h2>
+          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.12.0">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.12.0/Quicktrail-1.12.0-source.zip">Quicktrail 1.12.0 source code (ZIP)</a></p>
           <dl class="versions">
             <div><dt>1.12.0</dt><dd><strong>QuestieDB is now required</strong>Install the <a href="#guide">Forever version</a> for quest, item and location updates. Quicktrail keeps your chapter, skips, settings and learned flight paths. Some step numbers have changed.</dd></div>
             <div><dt>1.11.0</dt><dd><strong>About Quicktrail</strong>Find the addon version and copy links to this guide and the feedback page with <code>/qtrail about</code>.</dd></div>

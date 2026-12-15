@@ -132,17 +132,24 @@ h1 {
 }
 .button:hover { color: #211603; background: #ffe6b3; }
 .intro .actions { gap: 14px; }
+.intro .button { gap: 10px; }
 .donate {
-  gap: 10px;
   color: #082521;
   border-color: #b6f8e9;
   background: linear-gradient(178deg, #adf4e2, #68d6bd);
   box-shadow: inset 0 0 0 2px #145f5226, 0 4px 16px #010a124d;
 }
 .donate:hover { color: var(--ink); background: #b6f8e9; }
-.edition { margin-top: 16px; color: #d5e8e6; text-decoration: none; font-size: 15px; font-weight: 500; }
-.edition strong { color: var(--mint); font-weight: 600; }
-.edition:hover { text-decoration: underline; }
+.edition {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin-top: 16px;
+  font-size: 15px;
+  color: #d5e8e6;
+  text-shadow: 0 1px 5px #04111b;
+}
+.edition a { font-weight: 600; }
 .gallery { padding-block: 51px 39px; border-bottom: 1px solid var(--line); }
 .gallery-head, .categories, .viewer-head, .viewer-bar {
   display: flex;
@@ -405,8 +412,8 @@ footer .wrap { font-size: 14px; padding-block: 30px; flex-wrap: wrap; gap: 13px 
   .intro p { font-size: 16px; }
   .actions { gap: 17px; font-size: 14px; margin-top: 25px; }
   .button { padding: 10px 16px; gap: 7px; }
-  .intro .actions { gap: 10px; }
-  .intro .button { flex-grow: 1; padding-inline: 12px; }
+  .intro .actions { gap: 10px; width: 100%; }
+  .intro .button { flex-grow: 1; padding-inline: 12px; gap: 7px; }
   .edition { font-size: 14px; }
   .gallery { padding-block: 36px 28px; }
   .categories { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
@@ -430,10 +437,9 @@ footer .wrap { font-size: 14px; padding-block: 30px; flex-wrap: wrap; gap: 13px 
   section + section { margin-top: 48px; }
   footer .wrap { justify-content: center; }
 }
-@media (max-width: 410px) {
-  .intro .actions { width: 100%; font-size: clamp(13px, 4vw, 14px); }
-  .intro .button { padding-inline: 7px; }
-  .intro .button svg:last-child { display: none; }
+@media (max-width: 500px) {
+  .intro .button { width: 100%; }
+  .edition { width: 100%; justify-content: space-between; column-gap: 10px; }
 }
 @media (max-width: 350px) {
   .bar nav { gap: 3px; }
