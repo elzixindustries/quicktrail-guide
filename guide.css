@@ -143,6 +143,77 @@ h1 {
 .edition { margin-top: 16px; color: #d5e8e6; text-decoration: none; font-size: 15px; font-weight: 500; }
 .edition strong { color: var(--mint); font-weight: 600; }
 .edition:hover { text-decoration: underline; }
+.gallery { padding-block: 51px 39px; border-bottom: 1px solid var(--line); }
+.gallery-head, .categories, .viewer-head, .viewer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.gallery-head { gap: 30px; }
+.gallery-head h2 { flex: 1; margin: 0; }
+.categories { gap: clamp(14px, 2.4vw, 32px); }
+.categories button, dialog button {
+  font: 600 15px/1.4 system-ui, sans-serif;
+  color: var(--body);
+  padding: 10px 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.categories button { border-bottom: 2px solid transparent; }
+.categories button[aria-pressed="true"] { color: var(--mint); border-color: currentColor; }
+.categories button:hover, dialog button:hover { color: var(--bright); }
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  margin-top: 27px;
+}
+figure { margin: 0; }
+figure a {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: clamp(320px, 36vw, 410px);
+  padding: 24px;
+  cursor: zoom-in;
+  text-decoration: none;
+  background: radial-gradient(ellipse at 50% 35%, #1b3c47, #06131c 85%);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+figure a::after { content: "⤢"; position: absolute; right: 12px; top: 4px; font-size: 23px; color: var(--body); }
+figure a:hover { border-color: var(--mint); }
+figure img { width: 100%; height: 100%; min-height: 0; object-fit: contain; filter: drop-shadow(0 6px 10px #0006); }
+#leveling-shots img { max-height: 351px; }
+#flight-shots a, #quest-shots a { height: clamp(192px, 25vw, 296px); }
+figcaption { margin-top: 19px; font-size: 16px; }
+figcaption h3 { margin-bottom: 6px; color: var(--gold); }
+.gallery-note { margin: 22px 0 0; color: #9db4bf; font-size: 14px; }
+body:has(dialog[open]) { overflow: hidden; }
+dialog {
+  color: var(--body);
+  background: var(--ink);
+  padding: 12px 20px;
+  border: 1px solid #42606b;
+  border-radius: 8px;
+  width: min(96vw, 1000px);
+  max-width: 96vw;
+  max-height: 96dvh;
+}
+dialog::backdrop { background: #02090ee8; }
+dialog img { width: 100%; height: 70vh; height: min(72dvh, 96dvh - 144px); object-fit: contain; margin: 12px auto; }
+dialog button { min-width: 44px; min-height: 44px; font: 26px/1 system-ui, sans-serif; border-radius: 4px; }
+dialog button:hover { background: var(--panel); }
+.viewer-bar { font-size: 15px; }
+@media (max-width: 890px) {
+  .bar nav a[href="#updates"] { display: none; }
+  .gallery-head { display: block; }
+  .categories { margin-top: 14px; justify-content: flex-start; gap: 25px; }
+  .pair { gap: 20px; }
+  figure a { padding: 15px; }
+}
 .layout {
   position: relative;
   display: grid;
@@ -337,6 +408,16 @@ footer .wrap { font-size: 14px; padding-block: 30px; flex-wrap: wrap; gap: 13px 
   .intro .actions { gap: 10px; }
   .intro .button { flex-grow: 1; padding-inline: 12px; }
   .edition { font-size: 14px; }
+  .gallery { padding-block: 36px 28px; }
+  .categories { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+  .categories button { font-size: 14px; }
+  .pair { grid-template-columns: 1fr; gap: 28px; margin-top: 20px; }
+  .pair figure a, #flight-shots a, #quest-shots a { height: auto; padding: 0; background: none; border: 0; }
+  figure a::after { content: none; }
+  figure img { max-width: 100%; width: auto; height: auto; max-height: 420px; }
+  figcaption { margin-top: 12px; }
+  dialog { padding: 8px; }
+  .viewer-head h3 { padding-left: 6px; font-size: 20px; }
   .modes { grid-template-columns: 1fr; }
   .steps li { padding-left: 42px; }
   .steps li::before { width: 27px; height: 27px; font-size: 17px; }
@@ -353,4 +434,8 @@ footer .wrap { font-size: 14px; padding-block: 30px; flex-wrap: wrap; gap: 13px 
   .intro .actions { width: 100%; font-size: clamp(13px, 4vw, 14px); }
   .intro .button { padding-inline: 7px; }
   .intro .button svg:last-child { display: none; }
+}
+@media (max-width: 350px) {
+  .bar nav { gap: 3px; }
+  .categories button { font-size: 13px; }
 }

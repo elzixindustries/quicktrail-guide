@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081822">
-  <meta name="description" content="Quicktrail is a free solo leveling addon for World of Warcraft Forever. Set up your route, find flight paths, and look up in-game commands.">
+  <meta name="description" content="Explore Quicktrail, a free solo leveling addon for World of Warcraft Forever. See screenshots, choose a route, find flight paths, and look up commands.">
   <title>Quicktrail — Player guide · Elzix Industries</title>
   <link rel="icon" type="image/svg+xml" href="compass.svg">
   <link rel="stylesheet" href="guide.css">
@@ -26,6 +26,7 @@
       <a href="#top" class="brand"><img src="compass.svg" width="46" height="46" alt="">Elzix Industries</a>
       <nav aria-label="Main">
         <a href="#guide">Guide</a>
+        <a href="#screenshots">Screenshots</a>
         <a href="#commands">Commands</a>
         <a href="#updates">Updates</a>
         <a href="#feedback">Feedback</a>
@@ -46,6 +47,110 @@
         <a class="edition" href="#updates">What’s new in <strong>v1.11.0</strong></a>
       </div>
     </div>
+    <section class="wrap gallery" id="screenshots" aria-labelledby="screens-title">
+      <div class="gallery-head">
+        <h2 id="screens-title">Screenshots</h2>
+        <div class="categories" role="group" aria-label="Show screenshots of" hidden>
+          <button type="button" aria-controls="leveling-shots">Leveling</button>
+          <button type="button" aria-controls="setup-shots">Setup &amp; routes</button>
+          <button type="button" aria-controls="flight-shots">Flight paths</button>
+          <button type="button" aria-controls="quest-shots">Quest alerts</button>
+        </div>
+      </div>
+      <div class="pair" id="leveling-shots">
+        <figure>
+          <a href="screenshots/speed-run.png" aria-label="Enlarge Speed Run">
+            <img src="screenshots/speed-run.png" width="365" height="351" alt="Speed Run on chapter 4 in Loch Modan, with Gathering Idols selected and three upcoming steps.">
+          </a>
+          <figcaption>
+            <h3>Speed Run</h3>
+            Follow the compass to your next stop. Check <strong>Up next</strong> for other quests you can pick up along the way.
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="screenshots/dynamic.png" aria-label="Enlarge Dynamic mode">
+            <img src="screenshots/dynamic.png" width="776" height="766" alt="Dynamic mode tracks two nearby objectives in Westfall, with four of seven Tidehunters and five of seven Oracles complete.">
+          </a>
+          <figcaption>
+            <h3>Dynamic</h3>
+            See which objectives share a spot. Select a row under <strong>Nearby</strong> to point the compass at that target.
+          </figcaption>
+        </figure>
+      </div>
+      <div class="pair" id="setup-shots">
+        <figure>
+          <a href="screenshots/setup.png" aria-label="Enlarge character setup">
+            <img loading="lazy" src="screenshots/setup.png" width="1120" height="1192" alt="Welcome screen with Dynamic selected and separate switches for flight alerts, quest dialogs, and junk sales.">
+          </a>
+          <figcaption>
+            <h3>Character setup</h3>
+            Set your preferences the first time you play a character. Revisit them with <code>/qtrail setup</code>.
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="screenshots/routes.png" aria-label="Enlarge the Routes tab">
+            <img loading="lazy" src="screenshots/routes.png" width="1120" height="1240" alt="Routes tab with a saved Speed Run at step 2 of 50 in Lakeshire and controls for browsing chapters.">
+          </a>
+          <figcaption>
+            <h3>Chapter selection</h3>
+            Browse chapters by level and zone, or choose <strong>Resume Speed Run</strong> to return to your saved step.
+          </figcaption>
+        </figure>
+      </div>
+      <div class="pair" id="flight-shots">
+        <figure>
+          <a href="screenshots/flight-alert.png" aria-label="Enlarge the nearby flight path alert">
+            <img loading="lazy" src="screenshots/flight-alert.png" width="936" height="152" alt="Southshore flight path 45 yards away, with Guide me and Later buttons.">
+          </a>
+          <figcaption>
+            <h3>Flight path nearby</h3>
+            Quicktrail spots a flight master in Southshore while your route is in Loch Modan. Choose <strong>Guide me</strong> or <strong>Later</strong>.
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="screenshots/flight-guide.png" aria-label="Enlarge flight master guidance">
+            <img loading="lazy" src="screenshots/flight-guide.png" width="776" height="446" alt="Compass pointing to Darla Harris at 49.3, 52.3 in Hillsbrad Foothills, with Back to guide available.">
+          </a>
+          <figcaption>
+            <h3>Flight master detour</h3>
+            Follow the wing to Darla Harris. Once the stop is confirmed, your previous quest returns. <strong>Back to guide</strong> ends the detour early.
+          </figcaption>
+        </figure>
+      </div>
+      <div class="pair" id="quest-shots">
+        <figure>
+          <a href="screenshots/turn-in.png" aria-label="Enlarge the ready to turn in alert">
+            <img loading="lazy" src="screenshots/turn-in.png" width="936" height="478" alt="A green check marks Goretusk Liver Pie ready to turn in to Salma Saldean.">
+          </a>
+          <figcaption>
+            <h3>Ready to turn in</h3>
+            The last objective triggers a banner with the quest name and who to visit for your reward.
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="screenshots/reward.png" aria-label="Enlarge the quest reward alert">
+            <img loading="lazy" src="screenshots/reward.png" width="936" height="478" alt="A gold banner confirms Goretusk Liver Pie was turned in and shows the XP and coins earned.">
+          </a>
+          <figcaption>
+            <h3>Quest turned in</h3>
+            Check the XP and coins you earned. Adjust each banner and its sound independently under <strong>Alerts</strong>.
+          </figcaption>
+        </figure>
+      </div>
+      <p class="gallery-note">Select an image to enlarge it. Speed Run was captured in WoW. The other screens use Quicktrail’s offline preview with sample quests and substitute fonts.</p>
+    </section>
+    <dialog id="viewer" aria-labelledby="photo-title">
+      <div class="viewer-head">
+        <h3 id="photo-title" aria-live="polite"></h3>
+        <button type="button" aria-label="Close screenshot" autofocus>×</button>
+      </div>
+      <img alt="">
+      <div class="viewer-bar">
+        <button type="button" aria-label="Previous screenshot">←</button>
+        <a rel="noopener" target="_blank">Full size ↗</a>
+        <button type="button" aria-label="Next screenshot">→</button>
+      </div>
+    </dialog>
     <div class="wrap layout">
       <aside>
         <nav aria-label="Guide contents">

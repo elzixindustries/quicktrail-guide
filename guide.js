@@ -1,5 +1,54 @@
 "use strict";
 
+// Without scripting, all pairs are visible and each link opens its image.
+const categories = document.querySelector(".categories");
+const groups = [...categories.querySelectorAll("button")];
+function showGroup(selected) {
+  for (const button of groups) {
+    document.getElementById(button.getAttribute("aria-controls")).hidden = button !== selected;
+    button.setAttribute("aria-pressed", String(button === selected));
+  }
+}
+for (const button of groups) button.addEventListener("click", () => showGroup(button));
+showGroup(groups[0]);
+categories.hidden = false;
+
+const viewer = document.getElementById("viewer");
+if (typeof viewer.showModal === "function") {
+  const photos = [...document.querySelectorAll(".gallery figure a")];
+  const image = viewer.querySelector("img");
+  const title = document.getElementById("photo-title");
+  let current = 0;
+  function display(index) {
+    current = (index + photos.length) % photos.length;
+    const photo = photos[current];
+    image.src = photo.href;
+    image.alt = photo.querySelector("img").alt;
+    viewer.querySelector("a").href = photo.href;
+    title.textContent = photo.closest("figure").querySelector("h3").textContent +
+      " · " + (current + 1) + " of " + photos.length;
+  }
+  photos.forEach((photo, index) => photo.addEventListener("click", event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    display(index);
+    viewer.showModal();
+  }));
+  viewer.querySelector(".viewer-head button").addEventListener("click", () => viewer.close());
+  viewer.querySelector(".viewer-bar button:first-child").addEventListener("click", () => display(current - 1));
+  viewer.querySelector(".viewer-bar button:last-child").addEventListener("click", () => display(current + 1));
+  viewer.addEventListener("keydown", event => {
+    if (event.key === "ArrowLeft") display(current - 1);
+    if (event.key === "ArrowRight") display(current + 1);
+  });
+  viewer.addEventListener("click", event => {
+    if (event.target !== viewer) return;
+    const rect = viewer.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom) viewer.close();
+  });
+}
+
 // Keep all instructions readable without JavaScript. Copy only on a click.
 const notice = document.getElementById("notice");
 let dismiss;
