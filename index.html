@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081822">
+  <meta name="description" content="Quicktrail is a free solo leveling addon for World of Warcraft Forever. Set up your route, find flight paths, and look up in-game commands.">
+  <title>Quicktrail — Player guide · Elzix Industries</title>
+  <link rel="icon" type="image/svg+xml" href="compass.svg">
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="guide.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#guide">Skip to the player guide</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></symbol>
+    <symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="route" viewBox="0 0 24 24"><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="6" r="2.5"/><path d="M8 18h9a3 3 0 1 0 0-6H7a3 3 0 0 1 0-6h9"/></symbol>
+    <symbol id="speed" viewBox="0 0 24 24"><path d="m4 5 7 7-7 7m9-14 7 7-7 7"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a href="#top" class="brand"><img src="compass.svg" width="46" height="46" alt="">Elzix Industries</a>
+      <nav aria-label="Main">
+        <a href="#guide">Player guide</a>
+        <a href="#commands">Commands</a>
+        <a href="#updates">Updates</a>
+        <a href="#feedback">Feedback</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="wrap intro">
+        <div class="eyebrow">World of Warcraft Forever</div>
+        <h1>Quicktrail</h1>
+        <p>A free solo leveling guide for levels 1–60. Follow a planned route or let your quest log lead the way.</p>
+        <div class="actions">
+          <a class="button" href="#guide">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="edition" href="#updates">What’s new in <strong>v1.11.0</strong></a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap layout">
+      <aside>
+        <nav aria-label="Guide contents">
+          <p>In this guide</p>
+          <a href="#guide" aria-current="location">Getting started</a>
+          <a href="#modes">Leveling modes</a>
+          <a href="#flights">Flight paths</a>
+          <a href="#commands">Commands</a>
+          <a href="#updates">Updates</a>
+          <a href="#feedback">Feedback</a>
+        </nav>
+      </aside>
+      <article>
+        <section id="guide">
+          <h2>Getting started</h2>
+          <p class="lead">Join at any level. Quicktrail reads your current quests and remembers your choices for each character.</p>
+          <ol class="steps">
+            <li>
+              <h3>Install the addon</h3>
+              <p>Close WoW and extract the Quicktrail ZIP into your Forever AddOns folder. From the World of Warcraft folder, check that the file is here.</p>
+              <div class="path"><code>_forever_/Interface/AddOns/Quicktrail/Quicktrail.toc</code></div>
+            </li>
+            <li>
+              <h3>Choose your route</h3>
+              <p>Enable Quicktrail under <strong>AddOns</strong> at character selection. Log in and pick <strong>Dynamic</strong> or <strong>Speed Run</strong>. Choose whether to get flight alerts, automate quest dialogs, or sell grey junk.</p>
+            </li>
+            <li>
+              <h3>Follow the compass</h3>
+              <p>Select <strong>Start guiding</strong>. The arrow points to your next stop, and the panel shows what to do there. Use <code>/qtrail setup</code> to revisit those choices anytime.</p>
+            </li>
+          </ol>
+        </section>
+        <section id="modes">
+          <h2>Leveling modes</h2>
+          <p>Switch under <strong>Routes</strong> in <code>/qtrail</code>. Your saved Speed Run chapter stays in place while you explore.</p>
+          <div class="modes">
+            <div>
+              <h3><svg aria-hidden="true"><use href="#route"/></svg>Dynamic</h3>
+              <p>Good for exploring or picking up where you left off. Quicktrail groups nearby quests and adjusts when your location or quest log changes.</p>
+              <code>/qtrail dynamic</code>
+            </div>
+            <div>
+              <h3><svg aria-hidden="true"><use href="#speed"/></svg>Speed Run</h3>
+              <p>Follow numbered chapters for your race and level. When a step needs another level, the guide looks for quests while saving your place.</p>
+              <code>/qtrail speed</code>
+            </div>
+          </div>
+          <details>
+            <summary>Can I start at a different chapter?</summary>
+            <p>Yes. Browse the chapters under <strong>Routes</strong> before choosing. Starting another chapter replaces the current step and skips for this run. Your quests and completions stay intact.</p>
+          </details>
+          <details>
+            <summary>What if I run out of quests?</summary>
+            <p>Check <code>/qtrail held</code> for deferred objectives. Try <code>/qtrail sync</code> outdoors or check a nearby quest giver. Some characters need additional XP before the next chapter opens.</p>
+          </details>
+        </section>
+        <section id="flights">
+          <h2>Flight paths</h2>
+          <p>Within <strong>300 yards</strong> of a friendly or neutral flight master, a wing can appear at the top of your screen. Choose <strong>Guide me</strong> for a detour or <strong>Later</strong> to keep your current destination.</p>
+          <p>Talk to the flight master when you arrive. Your guide resumes once the path is confirmed. <strong>Back to guide</strong> cancels the detour without skipping a quest.</p>
+          <details>
+            <summary>Why am I seeing a flight path I already know?</summary>
+            <p>Forever sometimes reports every point as learned. <strong>Flight path nearby</strong> means Quicktrail can’t verify that stop yet. Open a flight master’s map on each continent as you travel so Quicktrail can remember your learned paths. You don’t need to buy a flight.</p>
+          </details>
+          <details>
+            <summary>Where can I turn these alerts off?</summary>
+            <p>Open <code>/qtrail</code>, select <strong>Alerts</strong>, and turn off <strong>Nearby flight paths</strong>. That choice applies to the current character.</p>
+          </details>
+        </section>
+        <section id="commands">
+          <h2>Commands</h2>
+          <p>Type these commands in WoW chat. You can also use <code>/quicktrail</code> in place of <code>/qtrail</code>.</p>
+          <div class="filter" hidden>
+            <input type="search" id="search" placeholder="Search commands or descriptions" aria-label="Search commands or descriptions">
+          </div>
+          <dl class="commands">
+            <div><dt><code>/qtrail</code></dt><dd>Open settings.</dd></div>
+            <div><dt><code>/qtrail setup</code></dt><dd>Review this character’s setup.</dd></div>
+            <div><dt><code>/qtrail about</code></dt><dd>Find the version, player guide, and feedback links.</dd></div>
+            <div><dt><code>/qtrail dynamic</code></dt><dd>Explore freely while keeping your Speed Run progress.</dd></div>
+            <div><dt><code>/qtrail speed</code></dt><dd>Join or resume a Speed Run.</dd></div>
+            <div><dt><code>/qtrail bag</code></dt><dd>Switch to the Cozy Sleeping Bag trip or return to leveling.</dd></div>
+            <div><dt><code>/qtrail route</code></dt><dd>List the next stops in your route.</dd></div>
+            <div><dt><code>/qtrail status</code></dt><dd>Check progress and your current destination.</dd></div>
+            <div><dt><code>/qtrail held</code></dt><dd>See which objectives are waiting and why.</dd></div>
+            <div><dt><code>/qtrail check</code></dt><dd>Check the current quest with WoW.</dd></div>
+            <div><dt><code>/qtrail sync</code></dt><dd>Read your quest log again and retry missing data.</dd></div>
+            <div><dt><code>/qtrail pin</code></dt><dd>Set a personal waypoint at the current stop.</dd></div>
+            <div><dt><code>/qtrail skip</code></dt><dd>Leave a flight detour or skip the current quest.</dd></div>
+            <div><dt><code>/qtrail undo</code></dt><dd>Undo the last skip in the active mode.</dd></div>
+            <div><dt><code>/qtrail restore</code></dt><dd>Clear skips for the active leveling mode.</dd></div>
+            <div><dt><code>/qtrail show</code></dt><dd>Show the guide.</dd></div>
+            <div><dt><code>/qtrail hide</code></dt><dd>Hide the guide.</dd></div>
+            <div><dt><code>/qtrail reset</code></dt><dd>Show the guide and restore its position.</dd></div>
+            <div><dt><code>/qtrail mark</code></dt><dd>Save a local snapshot of the current route for troubleshooting.</dd></div>
+            <div><dt><code>/qtrail log</code></dt><dd>Review recent diagnostics on this character.</dd></div>
+          </dl>
+          <p id="empty" hidden>No matching commands. Try “route”, “bag”, or “settings”.</p>
+        </section>
+        <section id="updates">
+          <h2>Updates</h2>
+          <dl class="versions">
+            <div><dt>1.11.0</dt><dd><strong>About Quicktrail</strong>Find the addon version and copy links to this guide and the feedback page with <code>/qtrail about</code>.</dd></div>
+            <div><dt>1.10.1</dt><dd><strong>Flight master checks</strong>Quicktrail remembers known paths per character and checks 65 locations when Forever’s discovery flags are missing or unreliable.</dd></div>
+            <div><dt>1.10.0</dt><dd><strong>Character setup</strong>Choose a leveling mode, flight alerts, quest automation, and junk sales on your first login with each character.</dd></div>
+          </dl>
+        </section>
+        <section id="feedback">
+          <h2>Feedback</h2>
+          <p>Found a missing flight path or a quest that sends you in circles? Include the addon version from <code>/qtrail about</code>, your level, faction, zone, and what you expected to happen.</p>
+          <p><strong>Reports are public.</strong> Leave out character names, account details, and saved files. Crop screenshots to remove chat and names.</p>
+          <div class="actions">
+            <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/issues/new">Send feedback on GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a href="https://github.com/elzixindustries/quicktrail-guide/issues">Browse issues</a>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>Quicktrail by <a href="https://github.com/elzixindustries">Elzix Industries</a></span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>

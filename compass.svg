@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160" height="160" viewBox="424 0 160 160">
+  <title>Quicktrail compass</title>
+  <defs>
+    <linearGradient id="gold" x2=".27" y2="1">
+      <stop stop-color="#805132"/><stop offset=".11" stop-color="#ffe8a7"/>
+      <stop offset=".29" stop-color="#e5b976"/><stop offset=".47" stop-color="#af7135"/>
+      <stop offset=".62" stop-color="#714423"/><stop offset=".86" stop-color="#d6a855"/>
+      <stop offset="1" stop-color="#fff2ba"/>
+    </linearGradient>
+    <linearGradient id="jade" x2=".08" y2="1">
+      <stop stop-color="#bfffea"/><stop offset=".46" stop-color="#2bd8be"/><stop offset="1" stop-color="#07616c"/>
+    </linearGradient>
+    <radialGradient id="face" cy=".42" r=".63">
+      <stop stop-color="#13424a"/><stop offset=".65" stop-color="#08212f"/>
+      <stop offset=".86" stop-color="#071522"/><stop offset="1" stop-color="#02090f"/>
+    </radialGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#39fff4" stop-opacity=".48"/><stop offset=".5" stop-color="#0ffecb" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#06ffd9" stop-opacity="0"/>
+    </radialGradient>
+    <g id="facet">
+      <path d="M0-19L16 0 0 19-16 0Z" fill="#052e37" stroke="url(#gold)" stroke-width="3.5"/>
+      <path d="M0-14L11 0 0 14-11 0Z" fill="url(#jade)"/>
+      <path d="M0-14V2L-11 0Z" fill="#d3fff7"/><path d="M0 2L11 0 0 14Z" fill="#00848b"/>
+    </g>
+    <g id="star">
+      <path d="M0-75L12-13 0 0-12-13Z" fill="#ffdb92" stroke="#3c260e" stroke-width="1.4"/>
+      <path d="M0-73L0 0-12-13Z" fill="url(#gold)"/>
+      <path d="M0-68L10-14" stroke="#fff4c9" stroke-width="2"/>
+      <path d="M13-11L41-41 10-17Z" fill="url(#gold)"/>
+    </g>
+    </defs>
+  <g transform="translate(504 80)">
+    <circle r="79" fill="url(#aura)"/><circle r="55" fill="url(#face)" stroke="url(#gold)" stroke-width="4"/>
+    <circle r="47" fill="none" stroke="#ab8957" stroke-width="2"/>
+    <circle r="43" fill="none" stroke="#52868a" stroke-width="5" stroke-dasharray="2 6.45"/>
+    <use xlink:href="#star"/><use xlink:href="#star" transform="rotate(90) scale(.91)"/>
+    <use xlink:href="#star" transform="rotate(180)"/><use xlink:href="#star" transform="rotate(270) scale(.91)"/>
+    <circle r="20" fill="#06212b" stroke="url(#gold)" stroke-width="2"/>
+    <use xlink:href="#facet"/>
+  </g>
+  </svg>
