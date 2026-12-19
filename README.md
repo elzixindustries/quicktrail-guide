@@ -1,8 +1,8 @@
 <h1 align="center"><a href="https://elzixindustries.github.io/quicktrail-guide/"><img src="quicktrail.png" width="100%" alt="Quicktrail · Solo leveling for Alliance and Horde in World of Warcraft Forever"></a></h1>
 
-<p align="center"><strong>Free addon for levels 1–60</strong> &nbsp;·&nbsp; Version 1.14.4 &nbsp;·&nbsp; By Elzix Industries</p>
+<p align="center"><strong>Free addon for levels 1–60</strong> &nbsp;·&nbsp; Version 1.14.5 &nbsp;·&nbsp; By Elzix Industries</p>
 <p align="center">
-  <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.14.4/Quicktrail-1.14.4.zip"><strong>Download Quicktrail</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.14.5/Quicktrail-1.14.5.zip"><strong>Download Quicktrail</strong></a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/">Player guide</a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/#updates">Updates</a> &nbsp;·&nbsp;
@@ -30,7 +30,7 @@ Quicktrail shows your next quest, who to talk to, and how far you need to travel
 
 ## Get started
 
-Download **[Quicktrail-1.14.4.zip](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.14.4/Quicktrail-1.14.4.zip)** (1.3 MB) for WoW Forever. You’ll also need QuestieDB.
+Download **[Quicktrail-1.14.5.zip](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.14.5/Quicktrail-1.14.5.zip)** (1.3 MB) for WoW Forever. You’ll also need QuestieDB.
 
 1. Install **QuestieDB** for your Forever game in [CurseForge](https://www.curseforge.com/wow/addons/questiedb) or download the [QuestieDB Forever ZIP](https://github.com/Questie/QuestieDB/releases/download/v1.1.15/QuestieDB-1.1.15-Forever.zip).
 2. Close WoW. Extract Quicktrail and any manually downloaded dependency into `World of Warcraft/_forever_/Interface/AddOns/`. Check for `Quicktrail/Quicktrail.toc` and `QuestieDB/QuestieDB_Forever.toc` in separate folders.
@@ -39,7 +39,7 @@ Download **[Quicktrail-1.14.4.zip](https://github.com/elzixindustries/quicktrail
 
 When upgrading, replace the old Quicktrail folder. Keep the WTF folder for saved progress and settings. Use `/qtrail about` to check both versions.
 
-The [release page](https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.14.4) includes the player download and the [matching addon source, build tools and tests](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.14.4/Quicktrail-1.14.4-source.zip). GitHub’s **Code → Download ZIP** and automatic **Source code** archives contain the guide website. For installation help, see the [player guide](https://elzixindustries.github.io/quicktrail-guide/#guide).
+The [release page](https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.14.5) includes the player download and the [matching addon source, build tools and tests](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.14.5/Quicktrail-1.14.5-source.zip). GitHub’s **Code → Download ZIP** and automatic **Source code** archives contain the guide website. For installation help, see the [player guide](https://elzixindustries.github.io/quicktrail-guide/#guide).
 
 <details>
 <summary><strong>See character setup and the chapter browser</strong></summary>
