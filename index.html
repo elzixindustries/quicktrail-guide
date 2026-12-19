@@ -41,11 +41,11 @@
         <h1>Quicktrail</h1>
         <p>A free solo leveling guide for levels 1–60. Follow a planned route or let your quest log lead the way.</p>
         <div class="actions">
-          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.14.5/Quicktrail-1.14.5.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
+          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.15.0/Quicktrail-1.15.0.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
           <a class="button donate" href="https://paypal.me/waynesteiner1" rel="noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg> Donate with PayPal <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="edition" id="download-details">
-          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.14.5">v1.14.5</a> · ZIP · 1.3 MB</span>
+          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.15.0">v1.15.0</a> · ZIP · 1.3 MB</span>
           <a href="#guide">Requires QuestieDB</a>
         </div>
       </div>
@@ -170,7 +170,7 @@
       <article>
         <section id="guide">
           <h2>Getting started</h2>
-          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.14.5/Quicktrail-1.14.5.zip">Download Quicktrail 1.14.5</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
+          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.15.0/Quicktrail-1.15.0.zip">Download Quicktrail 1.15.0</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
           <ol class="steps">
             <li>
               <h3>Install QuestieDB for Forever</h3>
@@ -253,7 +253,9 @@
             <div><dt><code>/qtrail restore</code></dt><dd>Clear skips for the active leveling mode.</dd></div>
             <div><dt><code>/qtrail show</code></dt><dd>Show the guide.</dd></div>
             <div><dt><code>/qtrail hide</code></dt><dd>Hide the guide.</dd></div>
-            <div><dt><code>/qtrail reset</code></dt><dd>Show the guide and restore its position.</dd></div>
+            <div><dt><code>/qtrail reset</code></dt><dd>Show the guide and restore its position (including Split widgets).</dd></div>
+            <div><dt><code>/qtrail style</code></dt><dd>Switch between <code>classic</code>, <code>sleek</code>, and <code>split</code> display layouts.</dd></div>
+            <div><dt><code>/qtrail opacity</code></dt><dd>Set backdrop opacity (<code>0–90</code>) for Sleek or Split cards, or <code>compass 0–90</code> for the Split compass.</dd></div>
             <div><dt><code>/qtrail mark</code></dt><dd>Save a local snapshot of the current route for troubleshooting.</dd></div>
             <div><dt><code>/qtrail log</code></dt><dd>Review recent diagnostics on this character.</dd></div>
           </dl>
@@ -261,8 +263,9 @@
         </section>
         <section id="updates">
           <h2>Updates</h2>
-          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.14.5">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.14.5/Quicktrail-1.14.5-source.zip">Quicktrail 1.14.5 source code (ZIP)</a></p>
+          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.15.0">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.15.0/Quicktrail-1.15.0-source.zip">Quicktrail 1.15.0 source code (ZIP)</a></p>
           <dl class="versions">
+            <div><dt>1.15.0</dt><dd><strong>Alternate display layouts &amp; transparency controls</strong>Choose between the default <strong>Classic</strong> Nightwatch panel, a compact translucent <strong>Sleek</strong> overlay, or a 3-widget <strong>Split</strong> layout (independently movable Wayfinder compass, Active Step card, and Up Next / Nearby tracker) in Initial Setup and <strong>Guide</strong> settings, with separate card and compass opacity controls from 0% to 90%.</dd></div>
             <div><dt>1.14.5</dt><dd><strong>Tram &amp; crossing onward-flight directions</strong>Travel steps now include the onward flight after taking the Deeprun Tram or a boat/zeppelin (such as riding the tram to Stormwind and flying to Lakeshire for Duskwood), route Redridge ↔ Duskwood through Three Corners instead of Goldshire, keep pointing to the tram entrance while in Ironforge or Stormwind, and let <strong>Later</strong> / <strong>Undo</strong> switch to a direct flight.</dd></div>
             <div><dt>1.14.4</dt><dd><strong>Speed Run “Up next” preview fix</strong>The <strong>Up next</strong> list now stays visible on the last stop of a regional group, before level gates, and on chapter finales, previewing your saved upcoming chapter steps (and the next chapter’s opening stops) with clear level and chapter tags.</dd></div>
             <div><dt>1.14.3</dt><dd><strong>Quick-use item button placement</strong>The docked quest-item and Hearthstone button now anchors on whichever side of the guide has more room on screen (defaulting to the right when the panel is on the left, and flipping cleanly when moved to the right) so it never clips off the edge of the screen.</dd></div>
