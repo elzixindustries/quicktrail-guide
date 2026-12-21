@@ -41,11 +41,11 @@
         <h1>Quicktrail</h1>
         <p>A free solo leveling guide for levels 1–60. Follow a planned route or let your quest log lead the way.</p>
         <div class="actions">
-          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.20.1/Quicktrail-1.20.1.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
+          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.20.2/Quicktrail-1.20.2.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
           <a class="button donate" href="https://paypal.me/waynesteiner1" rel="noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg> Donate with PayPal <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="edition" id="download-details">
-          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.20.1">v1.20.1</a> · ZIP · 1.3 MB</span>
+          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.20.2">v1.20.2</a> · ZIP · 1.3 MB</span>
           <a href="#guide">Requires QuestieDB</a>
         </div>
       </div>
@@ -170,7 +170,7 @@
       <article>
         <section id="guide">
           <h2>Getting started</h2>
-          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.20.1/Quicktrail-1.20.1.zip">Download Quicktrail 1.20.1</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
+          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.20.2/Quicktrail-1.20.2.zip">Download Quicktrail 1.20.2</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
           <ol class="steps">
             <li>
               <h3>Install QuestieDB for Forever</h3>
@@ -263,8 +263,9 @@
         </section>
         <section id="updates">
           <h2>Updates</h2>
-          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.20.1">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.20.1/Quicktrail-1.20.1-source.zip">Quicktrail 1.20.1 source code (ZIP)</a></p>
+          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.20.2">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.20.2/Quicktrail-1.20.2-source.zip">Quicktrail 1.20.2 source code (ZIP)</a></p>
           <dl class="versions">
+            <div><dt>1.20.2</dt><dd><strong>Nearby hostile mob guard for non-combat objectives</strong>World objects, ground collections, interactions, and visit spots now check normal hostile mob levels within 45 yards so Dynamic routing and Speed Run regional visits won’t send you into high-level camps (such as Lv 36–37 Lost Ones around <em>Draenethyst Crystals</em> at Lv 30 or Lv 33–34 Giant Yetis at <em>Flame of Uzel</em> at Lv 29), and stale saved visits clear automatically on reload.</dd></div>
             <div><dt>1.20.1</dt><dd><strong>Quick-use item button fix during travel</strong>Stopped showing usable quest items (such as <em>Morbent’s Bane</em> on <em>Fly to Sentinel Hill</em>) during flight, transport, and hub pickup/turn-in steps, and stopped showing the Hearthstone button on Mage/Druid Teleport and Shaman Astral Recall travel steps.</dd></div>
             <div><dt>1.20.0</dt><dd><strong>Major 1–60 speed &amp; excursion batching overhaul</strong>Cuts 6.5–9.4 hours off simulated 1–60 leveling across Dynamic, Regional, and Speed Run: Dynamic mode finishes full field loops without mid-trip town detours and grabs overlapping field-camp and en-route pickups; Regional visits double multi-quest hub batching, stop lone cross-zone breadcrumbs and single-quest flights, and return promptly to Speed Run chapters; Speed Run adds high-XP solo quests in Mount Hyjal, Riverglades, and Stranglethorn Vale with recompiled chapters, tuned Hearthstone usage, and automatic cursor migration; and Catalog guards block Darkmoon Faire event leaks, unfiltered Classic dungeon quests, and enemy-capital pickups.</dd></div>
             <div><dt>1.15.4</dt><dd><strong>Vendor-sold quest items, chapter chain pickups &amp; immediate follow-ups</strong>Quest items sold by vendors (such as <em>Bronze Tube</em> for <em>Look to the Stars</em>, <em>Flagon of Dwarven Honeymead</em>, <em>Healing Potion</em>, and <em>Gyrochronatom</em>) now route to friendly vendors with a <strong>BUY</strong> step instead of rare world boxes like <em>Box of Assorted Parts</em>; fixed an <code>allowPickups</code> bug that blocked 352 upcoming chapter chain quests from auto-accepting out of order; and turning in a quest in Speed Run now immediately auto-accepts safe same-NPC follow-ups and splices nearby town deliveries.</dd></div>
