@@ -41,11 +41,11 @@
         <h1>Quicktrail</h1>
         <p>A free solo leveling guide for levels 1–60. Follow a planned route or let your quest log lead the way.</p>
         <div class="actions">
-          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.21.1/Quicktrail-1.21.1.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
+          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.50.0/Quicktrail-1.50.0.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
           <a class="button donate" href="https://paypal.me/waynesteiner1" rel="noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg> Donate with PayPal <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="edition" id="download-details">
-          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.21.1">v1.21.1</a> · ZIP · 1.3 MB</span>
+          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.50.0">v1.50.0</a> · ZIP · 1.3 MB</span>
           <a href="#guide">Requires QuestieDB</a>
         </div>
       </div>
@@ -170,7 +170,7 @@
       <article>
         <section id="guide">
           <h2>Getting started</h2>
-          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.21.1/Quicktrail-1.21.1.zip">Download Quicktrail 1.21.1</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
+          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.50.0/Quicktrail-1.50.0.zip">Download Quicktrail 1.50.0</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
           <ol class="steps">
             <li>
               <h3>Install QuestieDB for Forever</h3>
@@ -263,8 +263,9 @@
         </section>
         <section id="updates">
           <h2>Updates</h2>
-          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.21.1">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.21.1/Quicktrail-1.21.1-source.zip">Quicktrail 1.21.1 source code (ZIP)</a></p>
+          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.50.0">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.50.0/Quicktrail-1.50.0-source.zip">Quicktrail 1.50.0 source code (ZIP)</a></p>
           <dl class="versions">
+            <div><dt>1.50.0</dt><dd><strong>Smarter Hearthstone bind prompts, lookahead &amp; loop ordering</strong>Adds missing Mount Hyjal and Dalaran innkeepers; explains directly on the <strong>BIND HEARTHSTONE?</strong> banner why you’re binding there (upcoming turn-ins, loop distance, or chapter hub); expands Hearthstone reserve lookahead across 10 steps so mounted players don’t waste a 60m Hearthstone right before a bigger return; orders multi-camp field loops near-to-far so you end at the farthest camp to Hearth straight home; and guards regional recovery and starter-zone routing against cross-continent lock-ins and cross-zone starter walks.</dd></div>
             <div><dt>1.21.1</dt><dd><strong>Regional route optimization, dead-end delivery filtering &amp; QuestieDB drop collision fix</strong>Stops Speed Run regional hubs from bundling low-XP dead-end or dungeon errands (such as <em>An Alarming Request</em> to Dalaran or premature <em>Hints of a New Plague?</em> hikes) while keeping purposeful chains and same-hub deliveries; merges pass-1 and pass-2 hub candidates and tightens current-zone/continent scoring to cut fragmented 1-quest visits and ocean ping-ponging; splices eligible same-zone follow-ups immediately while standing beside a quest giver; filters bogus QuestieDB object-drop collisions (like <em>Sealed Folder</em> pointing to <em>Alterac Granite</em> inside Darrow Hill yeti cave); and adds a permanent <code>tests/route_quality.lua</code> budget gate.</dd></div>
             <div><dt>1.21.0</dt><dd><strong>Capital-city navigation, minimap breadcrumbs, unified objective progress bars &amp; readable tooltips</strong>Adds mounted/indoor shortest-path routing across all 6 capitals (Stormwind, Orgrimmar, Ironforge, Thunder Bluff, Darnassus, and Undercity) with turn-by-turn compass steering, subtle bridge/tunnel/elevator cues, up to 3 fading minimap breadcrumb dots, and true walking distances in city hub ordering; Speed Run’s chapter progress bar now includes out-of-zone regional visits so it keeps moving smoothly without snapping backward; active multi-count and multi-objective camp goals now render with live progress bars directly on the Active Step card (expanding cleanly when multiple objectives overlap) while <strong>Up next</strong> always stays dedicated to upcoming stops; and HUD/map/route tooltips now use color hierarchy, right-aligned two-column metadata, and clean section spacing.</dd></div>
             <div><dt>1.20.2</dt><dd><strong>Nearby hostile mob guard for non-combat objectives</strong>World objects, ground collections, interactions, and visit spots now check normal hostile mob levels within 45 yards so Dynamic routing and Speed Run regional visits won’t send you into high-level camps (such as Lv 36–37 Lost Ones around <em>Draenethyst Crystals</em> at Lv 30 or Lv 33–34 Giant Yetis at <em>Flame of Uzel</em> at Lv 29), and stale saved visits clear automatically on reload.</dd></div>
