@@ -41,11 +41,11 @@
         <h1>Quicktrail</h1>
         <p>A free solo leveling guide for levels 1–60. Follow a planned route or let your quest log lead the way.</p>
         <div class="actions">
-          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.51.0/Quicktrail-1.51.0.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
+          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.52.0/Quicktrail-1.52.0.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
           <a class="button donate" href="https://paypal.me/waynesteiner1" rel="noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg> Donate with PayPal <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="edition" id="download-details">
-          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.51.0">v1.51.0</a> · ZIP · 1.3 MB</span>
+          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.52.0">v1.52.0</a> · ZIP · 1.3 MB</span>
           <a href="#guide">Requires QuestieDB</a>
         </div>
       </div>
@@ -170,7 +170,7 @@
       <article>
         <section id="guide">
           <h2>Getting started</h2>
-          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.51.0/Quicktrail-1.51.0.zip">Download Quicktrail 1.51.0</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
+          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.52.0/Quicktrail-1.52.0.zip">Download Quicktrail 1.52.0</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
           <ol class="steps">
             <li>
               <h3>Install QuestieDB for Forever</h3>
@@ -263,8 +263,9 @@
         </section>
         <section id="updates">
           <h2>Updates</h2>
-          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.51.0">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.51.0/Quicktrail-1.51.0-source.zip">Quicktrail 1.51.0 source code (ZIP)</a></p>
+          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.52.0">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.52.0/Quicktrail-1.52.0-source.zip">Quicktrail 1.52.0 source code (ZIP)</a></p>
           <dl class="versions">
+            <div><dt>1.52.0</dt><dd><strong>Patrolling NPC callouts &amp; opportunistic event-quest handling</strong>Automatically detects patrolling quest givers, turn-ins, and unique patrolling hunt targets from QuestieDB waypoints and surfaces a <strong>PATROLS</strong> badge, coordinate range, tooltip details, Split compass cue, and minimap breadcrumb dots; and removes timed scripted-event pickups like <em>Jungle Secrets</em> (Private Thorsen’s STV ambush) from base Speed Run chapters and proactive destinations (with automatic cursor migration) while still auto-accepting and guiding them whenever you spot the NPC offering one.</dd></div>
             <div><dt>1.51.0</dt><dd><strong>Neutral inn hearth recommendations, smart rebind guards &amp; mounted-only travel speed</strong>Fixes a faction lookup bug so all 11 neutral hubs (Booty Bay, Ratchet, Gadgetzan, Everlook, Cenarion Hold, Light’s Hope Chapel, Powderfuse Port, Shen’dralas, Summit of Eternity, Thendal Village, and Valanaar) now trigger <strong>BIND HEARTHSTONE?</strong> offers for both Alliance and Horde, keeps Farholde Keep Alliance-only and isolates shared-name Mount Hyjal inns by faction, and prevents destructive rebinds during twin-inn ping-ponging, out-of-zone Speed Run regional visits, or long Hearthstone cooldowns; also ensures only genuine mounted speed (never temporary sprints, dashes, or potions) is saved for walking vs. flight/hearth comparisons, automatically healing previously skewed characters on reload.</dd></div>
             <div><dt>1.50.3</dt><dd><strong>Smooth Stormwind &amp; capital-city routing with edge map-matching &amp; hysteresis</strong>Projects player positions onto walkable street and bridge edges rather than single nearest nodes so wide Stormwind boulevards and parallel canals stop snapping backward; adds sticky active-route hysteresis with smooth corridor pruning so the Wayfinder compass stays steady instead of flip-flopping between near-tied city routes; and aligns Stormwind’s Keep bridge, Cathedral ↔ Dwarven bridge, Central Canal, and Old Town junctions directly onto Blizzard guard/patrol corridors.</dd></div>
             <div><dt>1.50.2</dt><dd><strong>Capital-city turn-by-turn directions, patrol-verified graphs &amp; minimap breadcrumbs</strong>Rebuilds Ironforge’s tunnel and ring graph from real guard/patrol corridors (so Great Forge → Deeprun Tram steers north through the real Tinker Town tunnel instead of into a wall) and fixes Stormwind’s Dwarven District → Keep bridge and Undercity’s SE ring; fixes <code>Q.CityRoute</code> dropping cues after entry-node pruning and upgrades all 6 capitals to directional forward/reverse cues; displays city cues in mint across all HUD step types and right below the floating Split Wayfinder compass; and makes minimap breadcrumb dots larger and darker-rimmed for clear visibility against city maps.</dd></div>
