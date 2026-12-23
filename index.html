@@ -39,7 +39,7 @@
       <div class="wrap intro">
         <div class="eyebrow">World of Warcraft Forever</div>
         <h1>Quicktrail</h1>
-        <p>A free solo leveling guide for levels 1–60. Follow a planned route or let your quest log lead the way.</p>
+        <p>A free 1–60 solo speed leveling and dynamic questing guide. Highly optimized routes, smart Hearthstone use, and three layouts.</p>
         <div class="actions">
           <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.61.0/Quicktrail-1.61.0.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
           <a class="button donate" href="https://paypal.me/waynesteiner1" rel="noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg> Donate with PayPal <svg aria-hidden="true"><use href="#external"/></svg></a>
@@ -54,7 +54,9 @@
       <div class="gallery-head">
         <h2 id="screens-title">Screenshots</h2>
         <div class="categories" role="group" aria-label="Show screenshots of" hidden>
-          <button type="button" aria-controls="leveling-shots">Leveling</button>
+          <button type="button" aria-controls="leveling-shots">Modes</button>
+          <button type="button" aria-controls="layout-shots">Layouts</button>
+          <button type="button" aria-controls="smart-shots">Smart alerts</button>
           <button type="button" aria-controls="setup-shots">Setup &amp; routes</button>
           <button type="button" aria-controls="flight-shots">Flight paths</button>
           <button type="button" aria-controls="quest-shots">Quest alerts</button>
@@ -66,8 +68,8 @@
             <img src="screenshots/speed-run.png" width="365" height="351" alt="Speed Run on chapter 4 in Loch Modan, with Gathering Idols selected and three upcoming steps.">
           </a>
           <figcaption>
-            <h3>Speed Run</h3>
-            Follow the compass to your next stop. Check <strong>Up next</strong> for other quests you can pick up along the way.
+            <h3>Speed Run (Classic layout)</h3>
+            Grab overlapping hub quests together, clear camps in one pass, and follow the compass to your next stop.
           </figcaption>
         </figure>
         <figure>
@@ -75,8 +77,57 @@
             <img src="screenshots/dynamic.png" width="776" height="766" alt="Dynamic mode tracks two nearby objectives in Westfall, with four of seven Tidehunters and five of seven Oracles complete.">
           </a>
           <figcaption>
-            <h3>Dynamic</h3>
-            See which objectives share a spot. Select a row under <strong>Nearby</strong> to point the compass at that target.
+            <h3>Dynamic mode</h3>
+            Quest at your own pace. Select any row under <strong>Nearby</strong> to aim the compass at that target without losing your saved Speed Run step.
+          </figcaption>
+        </figure>
+      </div>
+      <div class="pair" id="layout-shots">
+        <figure>
+          <a href="screenshots/layout-sleek.png" aria-label="Enlarge Sleek display layout">
+            <img loading="lazy" src="screenshots/layout-sleek.png" width="752" height="664" alt="Sleek display layout showing a compact translucent card with live progress bars for Torn Fin Oracle and Tidehunter.">
+          </a>
+          <figcaption>
+            <h3>Sleek layout</h3>
+            A compact translucent card with live objective progress bars right on the active step. Switch anytime with <code>/qtrail style sleek</code>.
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="screenshots/layout-split.png" aria-label="Enlarge Split display layout">
+            <img loading="lazy" src="screenshots/layout-split.png" width="1472" height="544" alt="Split display layout with separate movable floating compass, compact active step card with patrol range, and floating Up Next widget.">
+          </a>
+          <figcaption>
+            <h3>Split layout</h3>
+            Three independently movable widgets: floating Wayfinder compass, compact Active Step card, and floating Up Next list.
+          </figcaption>
+        </figure>
+      </div>
+      <div class="pair" id="smart-shots">
+        <figure>
+          <a href="screenshots/hearth-bind.png" aria-label="Enlarge Smart Hearthstone bind prompt">
+            <img loading="lazy" src="screenshots/hearth-bind.png" width="960" height="172" alt="Bind Hearthstone prompt for Booty Bay Inn explaining an upcoming 4-turn-in 1,820 yd return loop.">
+          </a>
+          <figcaption>
+            <h3>Smart Hearthstone prompts</h3>
+            Speed Run only asks you to bind when the upcoming route actually plans a Hearth return, and tells you why right on the banner.
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="screenshots/green-hills-alert.png" aria-label="Enlarge Green Hills of Stranglethorn alert">
+            <img loading="lazy" src="screenshots/green-hills-alert.png" width="960" height="172" alt="Green Hills Complete 15/15 banner prompting bank withdrawal and Barnil Stonepot turn-in.">
+          </a>
+          <figcaption>
+            <h3>Green Hills page tracker</h3>
+            Kept out of mob-grind routing. Tracks all 15 pages across bags and bank and alerts the moment any chapter (or all four) is ready.
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="screenshots/optional-quest.png" aria-label="Enlarge Optional Quest Spotted alert">
+            <img loading="lazy" src="screenshots/optional-quest.png" width="960" height="172" alt="Optional Quest Spotted alert for Jungle Secrets when Private Thorsen is detected nearby.">
+          </a>
+          <figcaption>
+            <h3>Optional Quest live detection</h3>
+            Timed events and wide patrols stay out of your base route, then pop a one-click <strong>Guide me</strong> detour when you get close or spot the NPC.
           </figcaption>
         </figure>
       </div>
@@ -159,8 +210,11 @@
         <nav aria-label="Guide contents">
           <p>In this guide</p>
           <a href="#guide" aria-current="location">Getting started</a>
-          <a href="#modes">Leveling modes</a>
-          <a href="#flights">Flight paths</a>
+          <a href="#modes">Speed Run &amp; Dynamic</a>
+          <a href="#layouts">Display layouts</a>
+          <a href="#hearth">Smart Hearthstone</a>
+          <a href="#greenhills">Green Hills tracker</a>
+          <a href="#flights">Flight paths &amp; patrols</a>
           <a href="#commands">Commands</a>
           <a href="#updates">Updates</a>
           <a href="#feedback">Feedback</a>
@@ -193,18 +247,18 @@
           </ol>
         </section>
         <section id="modes">
-          <h2>Leveling modes</h2>
+          <h2>Speed Run &amp; Dynamic</h2>
           <p>Switch under <strong>Routes</strong> in <code>/qtrail</code>. Your saved Speed Run chapter stays in place while you explore.</p>
           <div class="modes">
             <div>
-              <h3><svg aria-hidden="true"><use href="#route"/></svg>Dynamic</h3>
-              <p>Good for exploring or picking up where you left off. Quicktrail groups nearby quests and adjusts when your location or quest log changes.</p>
-              <code>/qtrail dynamic</code>
+              <h3><svg aria-hidden="true"><use href="#speed"/></svg>Speed Run</h3>
+              <p>Highly optimized 1–60 solo routes for all 10 Alliance and Horde starts (including Skyborne). Groups hub pickups, merges shared mob kills, skips dead-end courier trips, bridges level gates automatically, and pulls on-the-way objectives forward.</p>
+              <code>/qtrail speed</code>
             </div>
             <div>
-              <h3><svg aria-hidden="true"><use href="#speed"/></svg>Speed Run</h3>
-              <p>Follow numbered chapters for your race and level. When a step needs another level, the guide looks for quests while saving your place.</p>
-              <code>/qtrail speed</code>
+              <h3><svg aria-hidden="true"><use href="#route"/></svg>Dynamic</h3>
+              <p>Quest at your own pace or pick up halfway through a zone. Groups nearby quests from your log and bags, tracks Forever’s library books (including banked copies), and lets you set your preferred enemy level range.</p>
+              <code>/qtrail dynamic</code>
             </div>
           </div>
           <details>
@@ -216,10 +270,29 @@
             <p>Check <code>/qtrail held</code> for deferred objectives. Try <code>/qtrail sync</code> outdoors or check a nearby quest giver. Some characters need additional XP before the next chapter opens.</p>
           </details>
         </section>
+        <section id="layouts">
+          <h2>Three display layouts</h2>
+          <p>Pick your style under <strong>Guide</strong> in <code>/qtrail</code> or with <code>/qtrail style classic|sleek|split</code>. Text scales from 12 to 26, and Sleek/Split backdrop opacity can be tuned separately from 0% to 90%.</p>
+          <ul>
+            <li><strong>Classic:</strong> Full Nightwatch panel with integrated compass, chapter progress bar, and step list.</li>
+            <li><strong>Sleek:</strong> Compact translucent card with live objective progress bars right on the active step (updating even during combat).</li>
+            <li><strong>Split:</strong> Three independently movable widgets — floating Wayfinder compass (with coordinates and patrol/city cues), compact Active Step card, and floating Up Next list.</li>
+          </ul>
+        </section>
+        <section id="hearth">
+          <h2>Smart Hearthstone routing</h2>
+          <p>In Speed Run, Quicktrail checks your upcoming chapter and regional steps before offering a bind. You only get a <strong>BIND HEARTHSTONE?</strong> banner when the route actually plans a Hearth-worthy return to that inn, and the banner tells you why (such as a 4-turn-in loop or the hub for your next chapter), covering all 11 neutral hubs including Booty Bay, Ratchet, Gadgetzan, Everlook, and Valanaar.</p>
+          <p>When your Hearthstone will be off cooldown at the end of a hub sweep, field camps are ordered near-to-far so you finish at the farthest camp and hearth straight back. Quicktrail also looks several steps ahead so you don’t burn a 60-minute cooldown right before a longer return.</p>
+        </section>
+        <section id="greenhills">
+          <h2>Green Hills of Stranglethorn</h2>
+          <p><em>The Green Hills of Stranglethorn</em> and Chapters I–IV stay out of normal routing so you never get sent to farm random mobs for missing pages. On your first trip into Stranglethorn Vale at level 30+, a one-time banner reminds you to stash pages in your bank while Quicktrail tracks all 15 pages and 4 assembled chapters across your bags and bank live.</p>
+          <p>Needed pages get a cyan bag border; once a page is already banked (or its chapter is done), extra copies stop highlighting so you know you can sell or list them on the AH. As soon as any chapter (or all four) is ready, a popup offers <strong>Guide me</strong> (routing to the nearest bank first if pages are banked, then straight to Barnil Stonepot without touching your route). Type <code>/qtrail pages</code> anytime to check what you’re still missing.</p>
+        </section>
         <section id="flights">
-          <h2>Flight paths</h2>
-          <p>Within <strong>300 yards</strong> of a friendly or neutral flight master (and <strong>500 yards</strong> for key continent hubs), a wing can appear at the top of your screen. Choose <strong>Guide me</strong> for a detour or <strong>Later</strong> to keep your current destination.</p>
-          <p>Talk to the flight master when you arrive. Quicktrail highlights your recommended destination on the flight map and resumes your guide once the path is confirmed. <strong>Back to guide</strong> cancels the detour without skipping a quest.</p>
+          <h2>Flight paths, patrols &amp; cities</h2>
+          <p>Within <strong>300 yards</strong> of a friendly or neutral flight master (and <strong>500 yards</strong> for key continent hubs), a wing can appear at the top of your screen. Choose <strong>Guide me</strong> for a detour or <strong>Later</strong> to keep your current destination. Quicktrail remembers learned stops per character, highlights your destination on the flight map, and compares walking, riding, flights, Hearthstone, boats, zeppelins, the Deeprun Tram, and class teleports.</p>
+          <p><strong>Optional quests &amp; patrols:</strong> Timed events and wide patrols like <em>Jungle Secrets</em> (Private Thorsen), <em>Pyrewood Ambush</em>, and <em>The Testament of Rexxar</em> stay out of your base route and pop a one-click <strong>Guide me</strong> alert when you get close or spot the NPC via nameplates, targeting, mouseover, or nearby speech. Patrolling quest NPCs also display a <strong>PATROLS</strong> badge, coordinate span, and minimap dots. All 6 capitals (Stormwind, Ironforge, Darnassus, Orgrimmar, Undercity, and Thunder Bluff) include turn-by-turn street, bridge, tunnel, and elevator routing with fading minimap breadcrumb dots.</p>
           <details>
             <summary>Why am I seeing a flight path I already know?</summary>
             <p>Forever sometimes reports every point as learned. <strong>Flight path nearby</strong> means Quicktrail can’t verify that stop yet. Open a flight master’s map on each continent as you travel so Quicktrail can remember your learned paths. You don’t need to buy a flight.</p>
@@ -242,6 +315,7 @@
             <div><dt><code>/qtrail dynamic</code></dt><dd>Explore freely while keeping your Speed Run progress.</dd></div>
             <div><dt><code>/qtrail speed</code></dt><dd>Join or resume a Speed Run.</dd></div>
             <div><dt><code>/qtrail bag</code></dt><dd>Switch to the Cozy Sleeping Bag trip or return to leveling.</dd></div>
+            <div><dt><code>/qtrail pages</code></dt><dd>Check Green Hills of Stranglethorn progress and missing page numbers.</dd></div>
             <div><dt><code>/qtrail route</code></dt><dd>List the next stops in your route.</dd></div>
             <div><dt><code>/qtrail status</code></dt><dd>Check progress and your current destination.</dd></div>
             <div><dt><code>/qtrail held</code></dt><dd>See which objectives are waiting and why.</dd></div>
