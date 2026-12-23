@@ -69,6 +69,14 @@ Switch between **Classic**, **Sleek**, and **Split** under **Guide** in `/qtrail
 
 Switch to **Dynamic** (`/qtrail dynamic`) anytime you want to quest on your own without losing your saved Speed Run chapter. Dynamic plans from your current spot, quest log, bags, and completed quests, groups overlapping objectives, lets you click any row under **Nearby** to aim the compass at that target, tracks WoW Forever's library books (including banked copies), and lets you customize your enemy level cap.
 
+## Cozy Sleeping Bag quest chain
+
+From level 14, Quicktrail includes a dedicated six-stage guide for the Cozy Sleeping Bag chain for both Alliance and Horde, kept separate from your main leveling route until you want to run it.
+
+- Click **Start** on the standing **Cozy Sleeping Bag** row in the panel (or type `/qtrail bag`) to follow the full chain with its own travel directions, crossings, and saved stage progress, and click **Back to guide** anytime to return to your exact Speed Run or Dynamic step.
+- Includes spot hints and approach trails for the tricky objects and climbs (Alexston Farmstead cart, Camp Taurajo ruins, Sun Rock Retreat trail, Stonewrought Dam carved faces, and the Thoradin's Wall cart climb).
+- If you pass within 500 yards of your next stage on the same map, Quicktrail offers a quick local detour and automatically puts you back on your leveling route afterward. Clears automatically once the chain is finished or the bag is in your bags or bank.
+
 ## Optional quests, patrols, cities, and flight paths
 
 <p align="center">
@@ -81,7 +89,6 @@ Switch to **Dynamic** (`/qtrail dynamic`) anytime you want to quest on your own 
 - **Patrolling NPC callouts:** Patrolling quest givers, turn-ins, and unique targets show a **PATROLS** badge, their coordinate range on the card and Split compass, and minimap dots.
 - **Capital-city routing:** Street, bridge, tunnel, canal, and elevator directions across Stormwind, Ironforge, Darnassus, Orgrimmar, Undercity, and Thunder Bluff, with subtle turn cues and fading minimap breadcrumb dots.
 - **Flight paths & transport:** Alerts within 300 yards of an undiscovered friendly or neutral flight master (500 yards for major hubs), remembers learned stops per character, highlights your recommended stop on the flight map, and compares walking, riding, flights, Hearthstone, boats, zeppelins, the Deeprun Tram, and class teleports.
-- **Cozy Sleeping Bag:** Optional six-quest chain available from level 14 whenever you want to take a quick break for the bag.
 
 ## Alerts, dialogs, and bag tools
 
