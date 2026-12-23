@@ -41,11 +41,11 @@
         <h1>Quicktrail</h1>
         <p>A free solo leveling guide for levels 1–60. Follow a planned route or let your quest log lead the way.</p>
         <div class="actions">
-          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.60.1/Quicktrail-1.60.1.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
+          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.61.0/Quicktrail-1.61.0.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
           <a class="button donate" href="https://paypal.me/waynesteiner1" rel="noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg> Donate with PayPal <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="edition" id="download-details">
-          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.60.1">v1.60.1</a> · ZIP · 1.3 MB</span>
+          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.61.0">v1.61.0</a> · ZIP · 1.3 MB</span>
           <a href="#guide">Requires QuestieDB</a>
         </div>
       </div>
@@ -170,7 +170,7 @@
       <article>
         <section id="guide">
           <h2>Getting started</h2>
-          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.60.1/Quicktrail-1.60.1.zip">Download Quicktrail 1.60.1</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
+          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.61.0/Quicktrail-1.61.0.zip">Download Quicktrail 1.61.0</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
           <ol class="steps">
             <li>
               <h3>Install QuestieDB for Forever</h3>
@@ -263,8 +263,9 @@
         </section>
         <section id="updates">
           <h2>Updates</h2>
-          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.60.1">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.60.1/Quicktrail-1.60.1-source.zip">Quicktrail 1.60.1 source code (ZIP)</a></p>
+          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.61.0">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.61.0/Quicktrail-1.61.0-source.zip">Quicktrail 1.61.0 source code (ZIP)</a></p>
           <dl class="versions">
+            <div><dt>1.61.0</dt><dd><strong>Green Hills of Stranglethorn passive page tracker &amp; turn-in alerts</strong>Removes <em>The Green Hills of Stranglethorn</em> and Chapters I–IV from base mob-grind routing while tracking all 15 pages and 4 assembled chapters across your bags and bank: shows a one-time Stranglethorn Vale bank tip at level 30+, stops highlighting duplicate bag copies of pages already stored in your bank, alerts as soon as any chapter (or the full 15/15 set) is ready with a one-click <strong>Guide me</strong> detour (routing to the nearest bank first if pages are banked, then handing off straight to Barnil Stonepot without changing your route), and adds <code>/qtrail pages</code> to check missing page numbers anytime.</dd></div>
             <div><dt>1.60.1</dt><dd><strong>Quest progress in combat</strong>The panel now shows the final count as soon as the quest is ready for turn-in, even if you are still fighting. The route advances after combat.</dd></div>
             <div><dt>1.60.0</dt><dd><strong>Optional Quest live NPC detection popup, dense multi-quest hub batching, route-hygiene overhaul &amp; automatic update cache refresh</strong>Adds a non-modal <strong>Optional Quest</strong> popup for timed-event, ambush, and wide-patrol NPCs that are not always present (including <em>Jungle Secrets</em> / Private Thorsen, <em>Pyrewood Ambush</em>, and <em>The Testament of Rexxar</em>, plus automatic detection for any sole starter patrolling 600+ yards): spots NPCs live via nameplates, targeting, mouseover, and nearby NPC speech to pop <strong>OPTIONAL QUEST SPOTTED</strong> at live coordinates, or offers proximity prompts with one-click <strong>Guide me</strong> (without changing your Speed Run step) and <strong>Not here / Skip</strong>; upgrades Speed Run regional batching to bundle more overlapping quests per hub and prefer dense 3+ quest field hubs (cutting estimated 1–60 leveling time by 1.8 hours across all 10 starts); eliminates multi-zone courier marathons and fixes a regional cache bug that sent players 3,000 yards across a zone for a lone ready turn-in with no playable follow-up (like <em>Singing Blue Shards</em> in Booty Bay) while preserving distant turn-ins that unlock playable work at the destination; tightens regional Hearthstone bind offers; and automatically refreshes stale cached regional visits when Quicktrail or QuestieDB updates while preserving your chapter, step, skips, flights, and settings.</dd></div>
             <div><dt>1.53.0</dt><dd><strong>Planned-use Speed Run hearthstone binding &amp; cross-zone delivery splicing fix</strong>Speed Run hearthstone bind offers now verify that your remaining planned chapter or regional visit actually travels far enough away (<code>&gt;= 1,000 yd</code> / 95s walk or cross-zone) and returns to that inn before suggesting a bind—stopping wasted binds right before leaving a zone like Darkshire → Stranglethorn Vale; gates <em>Supplies to Private Thorsen</em> (<code>#198</code>) out of base routes and auto-accept; and restricts regional hub delivery splicing to recipients within 350 yards of your position or remaining stops so Booty Bay visits never hijack into 3,000-yard cross-zone detours.</dd></div>
