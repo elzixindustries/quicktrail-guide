@@ -41,11 +41,11 @@
         <h1>Quicktrail</h1>
         <p>A free 1–60 solo speed leveling and dynamic questing guide. Highly optimized routes, smart Hearthstone use, and three layouts.</p>
         <div class="actions">
-          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.63.0/Quicktrail-1.63.0.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
+          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.64.0/Quicktrail-1.64.0.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
           <a class="button donate" href="https://paypal.me/waynesteiner1" rel="noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg> Donate with PayPal <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="edition" id="download-details">
-          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.63.0">v1.63.0</a> · ZIP · 1.4 MB</span>
+          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.64.0">v1.64.0</a> · ZIP · 1.4 MB</span>
           <a href="#guide">Requires QuestieDB</a>
         </div>
       </div>
@@ -225,7 +225,7 @@
       <article>
         <section id="guide">
           <h2>Getting started</h2>
-          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.63.0/Quicktrail-1.63.0.zip">Download Quicktrail 1.63.0</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
+          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.64.0/Quicktrail-1.64.0.zip">Download Quicktrail 1.64.0</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
           <ol class="steps">
             <li>
               <h3>Install QuestieDB for Forever</h3>
@@ -343,8 +343,9 @@
         </section>
         <section id="updates">
           <h2>Updates</h2>
-          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.63.0">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.63.0/Quicktrail-1.63.0-source.zip">Quicktrail 1.63.0 source code (ZIP)</a></p>
+          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.64.0">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.64.0/Quicktrail-1.64.0-source.zip">Quicktrail 1.64.0 source code (ZIP)</a></p>
           <dl class="versions">
+            <div><dt>1.64.0</dt><dd><strong>Optional Speed Run subareas &amp; whole-zone Thousand Needles wrap-up</strong>Adds curated optional Speed Run subareas (such as <em>Shimmering Flats</em> in Thousand Needles, <em>Hillsbrad Foothills</em>, <em>Desolace</em>, <em>Arathi Highlands</em>, <em>Dustwallow Marsh</em>, <em>Badlands</em>, <em>Searing Gorge</em>, and <em>Plaguelands</em>) with a clear <strong>Chapters | Optional subareas</strong> switcher in <strong>Settings → Routes</strong> (and <code>/qtrail optional</code>) plus a non-modal zone-entry popup offering <strong>Activate</strong> / <strong>Later</strong> when entering an available optional zone—always keeping your saved Speed Run chapter and step intact and letting you return anytime. Also widens local active-quest wrap-up to cover whole zones (such as entering Thousand Needles from the Great Lift or Thalanaar).</dd></div>
             <div><dt>1.63.0</dt><dd><strong>World map flight path pins &amp; trade-hub quest exclusions</strong>Displays all flight paths accessible to your character (both your faction and neutral hubs) on zone and continent maps, highlighting unlearned/needed flight paths with a bright gold wing icon and glowing halo versus calmer mint pins for learned paths—updating live as you learn paths, showing flight master details on hover, and toggleable under <strong>Settings → Alerts</strong>. Also excludes <em>You’re Hired!</em>, <em>Special Deliveries</em>, <em>Shipping Label</em>, Waylaid/Sealed Crates, and all <em>Craftsman’s Writ</em> trade-order quests (Marcy Baker and Dokimi) from Speed Run and Dynamic routing—even when already active in your quest log—while keeping cyan bag protection for Sealed Crates.</dd></div>
             <div><dt>1.62.1</dt><dd><strong>Out-of-chapter local quest wrap-up &amp; guarded object hazard gating</strong>When Speed Run has no saved regional visit and you’re standing in an outdoor zone outside your chapter with active solo-safe, non-grey quests in your log for that zone (great for mid-level joiners or finishing Shimmering Flats), Quicktrail wraps up and turns in those local quests before heading back to your chapter—without detouring into zones where you have no active quests and auto-clearing if you leave manually. Also applies guarding mob hazard levels (<code>AreaHazard</code>) to clickable world-object steps so Speed Run won’t send you into +4 orange/red camps like the Lv 38 trolls guarding <em>Kurzen’s Mystery</em> while green quests remain.</dd></div>
             <div><dt>1.62.0</dt><dd><strong>Leftover quest item detection, red bag borders, destroy tooltips &amp; mid-visit update fix</strong>Automatically detects leftover quest items in your bags whose quests are already completed, no longer in your quest log, or now grey (including incomplete grey quests still in your log), highlighting them with a coral-red bag border and a clear tooltip across Blizzard bags and third-party bag addons telling you which quest the item belonged to and whether it is safe to destroy or sell. Protects active/ready quests, multi-quest items still needed by a non-grey quest, valid starters, chain-handoff items, trade goods, tradable Green Hills pages, permanent unlinked utility items, and <code>/qtrail keep</code> overrides, with a toggle under <strong>Settings → Bags</strong>. Also fixes addon updates wiping an active Speed Run regional visit mid-hub (such as Shimmering Flats) when the planner schema hasn’t changed.</dd></div>
