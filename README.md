@@ -1,8 +1,8 @@
 <h1 align="center"><a href="https://elzixindustries.github.io/quicktrail-guide/"><img src="quicktrail.png" width="100%" alt="Quicktrail · Solo leveling for Alliance and Horde in World of Warcraft Forever"></a></h1>
 
-<p align="center"><strong>Free 1–60 speed leveling &amp; dynamic questing addon</strong> &nbsp;·&nbsp; Version 1.62.1 &nbsp;·&nbsp; By Elzix Industries</p>
+<p align="center"><strong>Free 1–60 speed leveling &amp; dynamic questing addon</strong> &nbsp;·&nbsp; Version 1.63.0 &nbsp;·&nbsp; By Elzix Industries</p>
 <p align="center">
-  <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.62.1/Quicktrail-1.62.1.zip"><strong>Download Quicktrail</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.63.0/Quicktrail-1.63.0.zip"><strong>Download Quicktrail</strong></a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/">Player guide</a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/#updates">Updates</a> &nbsp;·&nbsp;
@@ -88,7 +88,7 @@ From level 14, Quicktrail includes a dedicated six-stage guide for the Cozy Slee
 - **Optional quests with live NPC spotting:** Timed events and wide patrols like *Jungle Secrets* (Private Thorsen), *Pyrewood Ambush*, and *The Testament of Rexxar* stay out of your base route. When you get close or spot the NPC via nameplates, target, mouseover, or nearby speech, a popup offers **Guide me** or **Not here / Skip**.
 - **Patrolling NPC callouts:** Patrolling quest givers, turn-ins, and unique targets show a **PATROLS** badge, their coordinate range on the card and Split compass, and minimap dots.
 - **Capital-city routing:** Street, bridge, tunnel, canal, and elevator directions across Stormwind, Ironforge, Darnassus, Orgrimmar, Undercity, and Thunder Bluff, with subtle turn cues and fading minimap breadcrumb dots.
-- **Flight paths & transport:** Alerts within 300 yards of an undiscovered friendly or neutral flight master (500 yards for major hubs), remembers learned stops per character, highlights your recommended stop on the flight map, and compares walking, riding, flights, Hearthstone, boats, zeppelins, the Deeprun Tram, and class teleports.
+- **Flight paths & transport:** Shows all accessible faction and neutral flight masters on zone and continent maps (highlighting needed paths in glowing gold and learned paths in mint), alerts within 300 yards of an undiscovered flight master (500 yards for major hubs), remembers learned stops per character, highlights your recommended stop on the flight map, and compares walking, riding, flights, Hearthstone, boats, zeppelins, the Deeprun Tram, and class teleports.
 
 ## Alerts, dialogs, and bag tools
 
@@ -101,14 +101,14 @@ Live progress bars update during combat so you know right away when a quest is d
 
 ## Get started
 
-Download **[Quicktrail-1.62.1.zip](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.62.1/Quicktrail-1.62.1.zip)** (1.3 MB) for WoW Forever. You’ll also need QuestieDB.
+Download **[Quicktrail-1.63.0.zip](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.63.0/Quicktrail-1.63.0.zip)** (1.4 MB) for WoW Forever. You’ll also need QuestieDB.
 
 1. Install **QuestieDB** for WoW Forever in [CurseForge](https://www.curseforge.com/wow/addons/questiedb) or download the [QuestieDB Forever ZIP](https://github.com/Questie/QuestieDB/releases/download/v1.1.15/QuestieDB-1.1.15-Forever.zip).
 2. Close WoW and extract Quicktrail into `World of Warcraft/_forever_/Interface/AddOns/`. Check for `Quicktrail/Quicktrail.toc` and `QuestieDB/QuestieDB_Forever.toc` in separate folders.
 3. Enable both addons at character selection. On first login, pick your mode, layout, and switches, then click **Start guiding**.
 4. When upgrading, replace the old Quicktrail folder and keep `_forever_/WTF/`. Quicktrail automatically refreshes stale cached regional routes on login while keeping your chapter, step, skips, flights, and settings.
 
-The [release page](https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.62.1) includes the player download and the [matching addon source, build tools and tests](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.62.1/Quicktrail-1.62.1-source.zip).
+The [release page](https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.63.0) includes the player download and the [matching addon source, build tools and tests](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.63.0/Quicktrail-1.63.0-source.zip).
 
 ## Useful commands
 
