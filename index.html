@@ -41,11 +41,11 @@
         <h1>Quicktrail</h1>
         <p>A free 1–60 solo speed leveling and dynamic questing guide. Highly optimized routes, smart Hearthstone use, and three layouts.</p>
         <div class="actions">
-          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.65.3/Quicktrail-1.65.3.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
+          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.65.4/Quicktrail-1.65.4.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
           <a class="button donate" href="https://paypal.me/waynesteiner1" rel="noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg> Donate with PayPal <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="edition" id="download-details">
-          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.65.3">v1.65.3</a> · ZIP · 1.4 MB</span>
+          <span><a href="#updates" aria-label="What’s new in Quicktrail 1.65.4">v1.65.4</a> · ZIP · 1.4 MB</span>
           <a href="#guide">Requires QuestieDB</a>
         </div>
       </div>
@@ -225,7 +225,7 @@
       <article>
         <section id="guide">
           <h2>Getting started</h2>
-          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.65.3/Quicktrail-1.65.3.zip">Download Quicktrail 1.65.3</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
+          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.65.4/Quicktrail-1.65.4.zip">Download Quicktrail 1.65.4</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
           <ol class="steps">
             <li>
               <h3>Install QuestieDB for Forever</h3>
@@ -343,8 +343,9 @@
         </section>
         <section id="updates">
           <h2>Updates</h2>
-          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.65.3">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.65.3/Quicktrail-1.65.3-source.zip">Quicktrail 1.65.3 source code (ZIP)</a></p>
+          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.65.4">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.65.4/Quicktrail-1.65.4-source.zip">Quicktrail 1.65.4 source code (ZIP)</a></p>
           <dl class="versions">
+            <div><dt>1.65.4</dt><dd><strong>Stop lone distant turn-in-only detours after finishing field quests</strong>Drops a lone <code>&gt; 1,800 yd</code> turn-in-only tail after finishing a field quest (such as <em>Water Elementals</em> on northern Stranglethorn’s coast pointing 2,200+ yd south to Booty Bay with zero pickups and no playable local follow-up) whenever your saved chapter or a much closer same-zone / 3+ quest hub (like <em>Panther Mastery</em>) is ready instead—and closes a Forever 1.20× XP loophole in distant turn-in deferral, trimming another 0.3h–0.5h across 1–60 routes.</dd></div>
             <div><dt>1.65.3</dt><dd><strong>Faster quest completion &amp; turn-in response and Speed Run recovery fix</strong>Eliminates frame hitches and update lag when completing quests in the field or turning quests in—cutting Alliance planning time over 7× (p95 over 8× faster) by optimizing flight-network and tram travel costing, deferring cold multi-step <em>Up next</em> regional forecasts off-frame, persisting session-constant quest metadata across refreshes, making optional-subarea detection O(1) on your current zone, and tightening quest-completion/turn-in refresh delays. Also re-includes deferred current-level quests when Speed Run enters recovery so all 5 Horde starts reach 60 and Alliance clears the Lv 49 stall to Lv 59 under raw 1.00× XP.</dd></div>
             <div><dt>1.65.1</dt><dd><strong>Faster Speed Run regional routing across all 10 races</strong>Releases away-continent stays cleanly once an away coast runs out of productive work so players return to full hubs instead of getting trapped in distant scraps or recovery, stops lone far scraps and shallow overseas fallbacks from hiding closer multi-quest hubs, and guards against extreme cross-zone marathons and low-XP overland detours—cutting 10-race average 1–60 simulated time by over two hours and trimming nearly 50,000 average yards of travel.</dd></div>
             <div><dt>1.65.0</dt><dd><strong>Smarter overland transit, item-prerequisite safety &amp; cleaner mid-level Speed Run joins</strong>Preserves supply-before-use ordering when splicing preparation quests (such as <em>Marla's Last Wish</em>, <em>The Angry Scytheclaws</em>, <em>The Stave of Equinex</em>, <em>Scarlet Diversions</em>, and <em>No Soldier Left Behind</em>) into active Speed Run visits, auto-repairs inverted saved trips on reload, and stops shortcuts from promoting use objectives before collecting required items. Also prices high-level intermediate transit corridors (like Lv 38–44 Riverglades and Lv 50–58 Burning Steppes) realistically by character level so underleveled characters fly (e.g. Swamp of Sorrows / Lakeshire → Thelsamar for Badlands) instead of getting straight-line overland arrows through mountains and higher-level zones, strips cross-zone quest-log boosts and gray/marathon log exemptions from Speed Run area selection, blocks cross-continent breadcrumb auto-accepts (like <em>The Visiting Mage</em>), adds a non-blocking flight-sync reminder when flying with an unsynced flight map, and advances cleanly past nearly-finished boundary chapters when joining mid-level.</dd></div>
