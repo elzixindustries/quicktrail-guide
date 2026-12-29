@@ -1,8 +1,8 @@
 <h1 align="center"><a href="https://elzixindustries.github.io/quicktrail-guide/"><img src="quicktrail.png" width="100%" alt="Quicktrail · Solo leveling for Alliance and Horde in World of Warcraft Forever"></a></h1>
 
-<p align="center"><strong>Free 1–60 speed leveling &amp; dynamic questing addon</strong> &nbsp;·&nbsp; Version 1.65.7 &nbsp;·&nbsp; By Elzix Industries</p>
+<p align="center"><strong>Free 1–60 speed leveling &amp; dynamic questing addon</strong> &nbsp;·&nbsp; Version 1.66.0 &nbsp;·&nbsp; By Elzix Industries</p>
 <p align="center">
-  <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.65.7/Quicktrail-1.65.7.zip"><strong>Download Quicktrail</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.66.0/Quicktrail-1.66.0.zip"><strong>Download Quicktrail</strong></a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/">Player guide</a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/#updates">Updates</a> &nbsp;·&nbsp;
@@ -28,6 +28,14 @@ Quicktrail is a free solo leveling guide for levels 1–60 in World of Warcraft 
 - Bridges level gates automatically when you arrive a level short, saving your chapter step while routing you to the best nearby quest hub until you ding.
 - Pulls on-the-way objectives and closer town turn-ins forward automatically, or offers **Do now** when there is a small detour.
 - Lets you join at any level and remembers your chapter, step, and skips across reloads and mode switches.
+
+## Built-in Talent Tree Guide (all 9 classes)
+
+Open your WoW Forever talent window (**N**) to see Quicktrail’s companion **Talent Guide** drawer alongside your trees, covering all **9 classes** and **27 complete 51-point Forever 1.60.1 builds** (3 per class).
+
+- **Build overviews & solo questing pick:** Compare all three specs for your class with point splits, summaries, key strengths, level milestones, and solo tips. Each class pre-selects its **★ Recommended for Solo Questing** build (*Protection* Warrior, *Retribution* Paladin, *Beast Mastery* Hunter, *Combat* Rogue, *Shadow* Priest, *Enhancement* Shaman, *Frost* Mage, *Affliction* Warlock, *Feral Combat* Druid), with one-click switching saved per character.
+- **Live next-point highlight & Tree Markers:** Highlights the exact next talent button right on Blizzard’s live tree (`NEXT` in gold when points are available, `NEXT LVL` preview when at zero), updates immediately as you click points, recovers cleanly if you spent points off-plan, and offers toggleable target-rank **Tree Markers** across the tree.
+- **Final Level 60 Build viewer:** Click **View Final Build (51 pts)** (or run `/qtrail talents preview`) to inspect the full 3-tree Level 60 layout with prerequisite connectors, spell tooltips showing planned levels and reasons, learned vs. remaining progress, and build-comparison tabs.
 
 ## Smart Hearthstone routing
 
@@ -101,14 +109,14 @@ Live progress bars update during combat so you know right away when a quest is d
 
 ## Get started
 
-Download **[Quicktrail-1.65.7.zip](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.65.7/Quicktrail-1.65.7.zip)** (1.4 MB) for WoW Forever. You’ll also need QuestieDB.
+Download **[Quicktrail-1.66.0.zip](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.66.0/Quicktrail-1.66.0.zip)** (1.4 MB) for WoW Forever. You’ll also need QuestieDB.
 
 1. Install **QuestieDB** for WoW Forever in [CurseForge](https://www.curseforge.com/wow/addons/questiedb) or download the [QuestieDB Forever ZIP](https://github.com/Questie/QuestieDB/releases/download/v1.1.15/QuestieDB-1.1.15-Forever.zip).
 2. Close WoW and extract Quicktrail into `World of Warcraft/_forever_/Interface/AddOns/`. Check for `Quicktrail/Quicktrail.toc` and `QuestieDB/QuestieDB_Forever.toc` in separate folders.
 3. Enable both addons at character selection. On first login, pick your mode, layout, and switches, then click **Start guiding**.
 4. When upgrading, replace the old Quicktrail folder and keep `_forever_/WTF/`. Quicktrail automatically refreshes stale cached regional routes on login while keeping your chapter, step, skips, flights, and settings.
 
-The [release page](https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.65.7) includes the player download and the [matching addon source, build tools and tests](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.65.7/Quicktrail-1.65.7-source.zip).
+The [release page](https://github.com/elzixindustries/quicktrail-guide/releases/tag/v1.66.0) includes the player download and the [matching addon source, build tools and tests](https://github.com/elzixindustries/quicktrail-guide/releases/download/v1.66.0/Quicktrail-1.66.0-source.zip).
 
 ## Useful commands
 
@@ -119,6 +127,7 @@ The [release page](https://github.com/elzixindustries/quicktrail-guide/releases/
 | `/qtrail dynamic` | Plan around your current quests without losing your Speed Run step. |
 | `/qtrail style classic\|sleek\|split` | Switch between Classic, Sleek, and Split display layouts. |
 | `/qtrail opacity 0-90` | Adjust Sleek or Split backdrop opacity (`compass 0-90` for Split compass). |
+| `/qtrail talents` | Print your active talent build & next point and open the Level 60 Final Build preview. |
 | `/qtrail pages` | Check Green Hills of Stranglethorn progress and missing page numbers. |
 | `/qtrail bag` | Start or resume the Cozy Sleeping Bag trip from level 14. |
 | `/qtrail reset` | Bring the guide and Split widgets back on screen. |
