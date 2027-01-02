@@ -1,11 +1,12 @@
 <h1 align="center"><a href="https://elzixindustries.github.io/quicktrail-guide/"><img src="quicktrail.png" width="100%" alt="Quicktrail · Solo leveling for Alliance and Horde in World of Warcraft Forever"></a></h1>
 
-<p align="center"><strong>Free 1–60 speed leveling &amp; dynamic questing addon</strong> &nbsp;·&nbsp; Version 2.01.00 &nbsp;·&nbsp; By Elzix Industries</p>
+<p align="center"><strong>Free 1–60 speed leveling &amp; dynamic questing addon</strong> &nbsp;·&nbsp; Version 2.01.01 &nbsp;·&nbsp; By Elzix Industries</p>
 <p align="center">
-  <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.01.00/Quicktrail-2.01.00.zip"><strong>Download Quicktrail</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.01.01/Quicktrail-2.01.01.zip"><strong>Download Quicktrail</strong></a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/">Player guide</a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/#updates">Updates</a> &nbsp;·&nbsp;
+  <a href="https://discord.gg/HKuJZwWsgz">Join our Discord</a> &nbsp;·&nbsp;
   <a href="https://github.com/elzixindustries/quicktrail-guide/issues/new">Send feedback</a> &nbsp;·&nbsp;
   <a href="https://elzixindustries.github.io/quicktrail-guide/#support">Support Quicktrail</a>
 </p>
@@ -24,8 +25,9 @@ Quicktrail is a free solo leveling guide for levels 1–60 in World of Warcraft 
   <a href="screenshots/routes.png"><img src="screenshots/routes.png" width="47%" alt="Routes tab showing chapter selection and saved Speed Run progress"></a>
 </p>
 
-- Groups overlapping hub quests together, favors dense multi-quest hubs over lone errands, and merges shared mob kills so you clear each camp once.
-- Bridges level gates automatically when you arrive a level short, saving your chapter step while routing you to the best nearby quest hub until you ding.
+- Groups overlapping hub quests and ready town turn-ins together, orders multi-hub zones from your actual entry point, favors dense multi-quest hubs (and expiring full-XP hubs) over lone errands, and merges shared mob kills so you clear each camp once.
+- Bridges level gates automatically with live **side-area progress counters & progress bars** (`Ch. X • Zone 2/6`, `To Ch. X • Zone`, `Optional • Zone`), saving your chapter step while routing you to the best nearby quest hub until you ding.
+- Lets you tune **Combat Difficulty per character** (`Safe -1`, `Even 0`, `Standard +1`, `Aggressive +2` with class recommendations), protects you from hostile-guarded outdoor camps/objects, prioritizes **active timed quests** automatically with a gold `TIMED` badge, and guides multi-step reagent/supply quests in order.
 - Pulls on-the-way objectives and closer town turn-ins forward automatically, or offers **Do now** when there is a small detour.
 - Lets you join at any level and remembers your chapter, step, and skips across reloads and mode switches.
 
@@ -94,7 +96,9 @@ From level 14, Quicktrail includes a dedicated six-stage guide for the Cozy Slee
 </p>
 
 - **Optional quests with live NPC spotting:** Timed events and wide patrols like *Jungle Secrets* (Private Thorsen), *Pyrewood Ambush*, and *The Testament of Rexxar* stay out of your base route. When you get close or spot the NPC via nameplates, target, mouseover, or nearby speech, a popup offers **Guide me** or **Not here / Skip**.
-- **Patrolling NPC callouts:** Patrolling quest givers, turn-ins, and unique targets show a **PATROLS** badge, their coordinate range on the card and Split compass, and minimap dots.
+- **Class supply vendor markers:** Highlights friendly and neutral supply vendors tailored to your class on the World Map and Minimap (ammo for Hunters/Warriors, poisons & tools for Rogues, reagents for casters/healers, and Demon Grimoires for Warlocks) with stock tooltips, repair indicators, and `/qtrail vendors`.
+- **Zone exits & 42-zone road hover paths:** Marks roads, mountain passes, tunnels, bridges, lifts, and ports across 51 zones with smart-anchored destination tooltips and curated road paths on hover.
+- **Patrolling NPC callouts & route tracks:** Patrolling quest givers, turn-ins, and unique targets show a **PATROLS** badge, their coordinate range on the card and Split compass, translucent patrol tracks on the World Map, and 6 proximity-sorted minimap breadcrumbs.
 - **Capital-city routing:** Street, bridge, tunnel, canal, and elevator directions across Stormwind, Ironforge, Darnassus, Orgrimmar, Undercity, and Thunder Bluff, with subtle turn cues and fading minimap breadcrumb dots.
 - **Flight paths & transport:** Shows all accessible faction and neutral flight masters on zone and continent maps (highlighting needed paths in glowing gold and learned paths in mint), alerts within 300 yards of an undiscovered flight master (500 yards for major hubs), remembers learned stops per character, highlights your recommended stop on the flight map, and compares walking, riding, flights, Hearthstone, boats, zeppelins, the Deeprun Tram, and class teleports.
 
@@ -109,14 +113,14 @@ Live progress bars update during combat so you know right away when a quest is d
 
 ## Get started
 
-Download **[Quicktrail-2.01.00.zip](https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.01.00/Quicktrail-2.01.00.zip)** (1.4 MB) for WoW Forever. You’ll also need QuestieDB.
+Download **[Quicktrail-2.01.01.zip](https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.01.01/Quicktrail-2.01.01.zip)** (1.4 MB) for WoW Forever. You’ll also need QuestieDB.
 
 1. Install **QuestieDB** for WoW Forever in [CurseForge](https://www.curseforge.com/wow/addons/questiedb) or download the [QuestieDB Forever ZIP](https://github.com/Questie/QuestieDB/releases/download/v1.1.15/QuestieDB-1.1.15-Forever.zip).
 2. Close WoW and extract Quicktrail into `World of Warcraft/_forever_/Interface/AddOns/`. Check for `Quicktrail/Quicktrail.toc` and `QuestieDB/QuestieDB_Forever.toc` in separate folders.
 3. Enable both addons at character selection. On first login, pick your mode, layout, and switches, then click **Start guiding**.
 4. When upgrading, replace the old Quicktrail folder and keep `_forever_/WTF/`. Quicktrail automatically refreshes stale cached regional routes on login while keeping your chapter, step, skips, flights, and settings.
 
-The [release page](https://github.com/elzixindustries/quicktrail-guide/releases/tag/v2.01.00) includes the player download and the [matching addon source, build tools and tests](https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.01.00/Quicktrail-2.01.00-source.zip).
+The [release page](https://github.com/elzixindustries/quicktrail-guide/releases/tag/v2.01.01) includes the player download and the [matching addon source, build tools and tests](https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.01.01/Quicktrail-2.01.01-source.zip).
 
 ## Useful commands
 
@@ -131,8 +135,12 @@ The [release page](https://github.com/elzixindustries/quicktrail-guide/releases/
 | `/qtrail pages` | Check Green Hills of Stranglethorn progress and missing page numbers. |
 | `/qtrail bag` | Start or resume the Cozy Sleeping Bag trip from level 14. |
 | `/qtrail reset` | Bring the guide and Split widgets back on screen. |
+| `/qtrail difficulty` | Set per-character Combat Difficulty (`safe`, `even`, `standard`, or `aggressive`). |
+| `/qtrail vendors` | List nearby class supply vendors (ammo, poisons/tools, reagents, grimoires). |
+| `/qtrail mount` | Check Lv 40/60 riding trainer & mount costs with live reputation discounts or start guiding. |
+| `/qtrail discord` | Open the Discord community & feedback invite popup. |
 | `/qtrail about` | Check your Quicktrail and QuestieDB versions. |
 
-[Search the full command reference](https://elzixindustries.github.io/quicktrail-guide/#commands) · [Report a problem](https://github.com/elzixindustries/quicktrail-guide/issues/new)
+[Join our Discord](https://discord.gg/HKuJZwWsgz) · [Search the full command reference](https://elzixindustries.github.io/quicktrail-guide/#commands) · [Report a problem](https://github.com/elzixindustries/quicktrail-guide/issues/new)
 
 Quicktrail is free for everyone. If it saved you a trip across Azeroth, you can [support future updates on PayPal](https://elzixindustries.github.io/quicktrail-guide/#support).

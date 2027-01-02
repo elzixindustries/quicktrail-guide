@@ -41,11 +41,11 @@
         <h1>Quicktrail</h1>
         <p>A free 1–60 solo speed leveling, dynamic questing, and talent build guide. Highly optimized routes, live talent highlighting, smart Hearthstone use, and three layouts.</p>
         <div class="actions">
-          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.01.00/Quicktrail-2.01.00.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
+          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.01.01/Quicktrail-2.01.01.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
           <a class="button donate" href="https://paypal.me/waynesteiner1" rel="noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg> Donate with PayPal <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="edition" id="download-details">
-          <span><a href="#updates" aria-label="What’s new in Quicktrail 2.01.00">v2.01.00</a> · ZIP · 1.4 MB</span>
+          <span><a href="#updates" aria-label="What’s new in Quicktrail 2.01.01">v2.01.01</a> · ZIP · 1.4 MB</span>
           <a href="#guide">Requires QuestieDB</a>
         </div>
       </div>
@@ -226,7 +226,7 @@
       <article>
         <section id="guide">
           <h2>Getting started</h2>
-          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.01.00/Quicktrail-2.01.00.zip">Download Quicktrail 2.01.00</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
+          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.01.01/Quicktrail-2.01.01.zip">Download Quicktrail 2.01.01</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
           <ol class="steps">
             <li>
               <h3>Install QuestieDB for Forever</h3>
@@ -254,7 +254,7 @@
           <div class="modes">
             <div>
               <h3><svg aria-hidden="true"><use href="#speed"/></svg>Speed Run</h3>
-              <p>Highly optimized 1–60 solo routes for all 10 Alliance and Horde starts (including Skyborne). Groups hub pickups, merges shared mob kills, skips dead-end courier trips, bridges level gates automatically, and pulls on-the-way objectives forward.</p>
+              <p>Highly optimized 1–60 solo routes for all 10 Alliance and Horde starts (including Skyborne). Orders multi-hub zones from your entry point, bundles hub turn-ins and pickups, bridges level gates with live side-area progress bars, prioritizes active timed quests with a gold <code>TIMED</code> badge, and lets you tune <strong>Combat Difficulty</strong> per character (<code>Safe -1</code> through <code>Aggressive +2</code>).</p>
               <code>/qtrail speed</code>
             </div>
             <div>
@@ -312,7 +312,7 @@
         <section id="flights">
           <h2>Flight paths, patrols &amp; cities</h2>
           <p>Within <strong>300 yards</strong> of a friendly or neutral flight master (and <strong>500 yards</strong> for key continent hubs), a wing can appear at the top of your screen. Choose <strong>Guide me</strong> for a detour or <strong>Later</strong> to keep your current destination. Quicktrail remembers learned stops per character, highlights your destination on the flight map, and compares walking, riding, flights, Hearthstone, boats, zeppelins, the Deeprun Tram, and class teleports.</p>
-          <p><strong>Optional quests &amp; patrols:</strong> Timed events and wide patrols like <em>Jungle Secrets</em> (Private Thorsen), <em>Pyrewood Ambush</em>, and <em>The Testament of Rexxar</em> stay out of your base route and pop a one-click <strong>Guide me</strong> alert when you get close or spot the NPC via nameplates, targeting, mouseover, or nearby speech. Patrolling quest NPCs also display a <strong>PATROLS</strong> badge, coordinate span, and minimap dots. All 6 capitals (Stormwind, Ironforge, Darnassus, Orgrimmar, Undercity, and Thunder Bluff) include turn-by-turn street, bridge, tunnel, and elevator routing with fading minimap breadcrumb dots.</p>
+          <p><strong>Class supply vendors, zone exits &amp; patrols:</strong> World Map and Minimap badges highlight friendly and neutral supply vendors for your class (ammo, poisons/tools, reagents, and grimoires via <code>/qtrail vendors</code>), while 51 zones show road, pass, tunnel, bridge, and port exits with curated hover road paths across 42 zones. Timed events and wide patrols like <em>Jungle Secrets</em> (Private Thorsen), <em>Pyrewood Ambush</em>, and <em>The Testament of Rexxar</em> stay out of your base route and pop a one-click <strong>Guide me</strong> alert when spotted. Patrolling quest targets display a <strong>PATROLS</strong> badge, translucent World Map patrol tracks, and 6 proximity-sorted minimap breadcrumbs. All 6 capitals include turn-by-turn street, bridge, tunnel, and elevator routing.</p>
           <details>
             <summary>Why am I seeing a flight path I already know?</summary>
             <p>Forever sometimes reports every point as learned. <strong>Flight path nearby</strong> means Quicktrail can’t verify that stop yet. Open a flight master’s map on each continent as you travel so Quicktrail can remember your learned paths. You don’t need to buy a flight.</p>
@@ -332,6 +332,10 @@
             <div><dt><code>/qtrail</code></dt><dd>Open settings.</dd></div>
             <div><dt><code>/qtrail setup</code></dt><dd>Review this character’s setup.</dd></div>
             <div><dt><code>/qtrail about</code></dt><dd>Check both addon versions and find the player guide and feedback links.</dd></div>
+            <div><dt><code>/qtrail discord</code></dt><dd>Open the Discord community &amp; feedback invite popup.</dd></div>
+            <div><dt><code>/qtrail difficulty</code></dt><dd>Set per-character Combat Difficulty (<code>safe</code>, <code>even</code>, <code>standard</code>, or <code>aggressive</code>).</dd></div>
+            <div><dt><code>/qtrail vendors</code></dt><dd>List nearby class supply vendors (ammo, poisons/tools, reagents, grimoires).</dd></div>
+            <div><dt><code>/qtrail mount</code></dt><dd>Check Lv 40/60 riding trainer &amp; mount costs with live reputation discounts or start guiding.</dd></div>
             <div><dt><code>/qtrail dynamic</code></dt><dd>Explore freely while keeping your Speed Run progress.</dd></div>
             <div><dt><code>/qtrail speed</code></dt><dd>Join or resume a Speed Run.</dd></div>
             <div><dt><code>/qtrail bag</code></dt><dd>Switch to the Cozy Sleeping Bag trip or return to leveling.</dd></div>
@@ -358,8 +362,9 @@
         </section>
         <section id="updates">
           <h2>Updates</h2>
-          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v2.01.00">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.01.00/Quicktrail-2.01.00-source.zip">Quicktrail 2.01.00 source code (ZIP)</a></p>
+          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v2.01.01">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.01.01/Quicktrail-2.01.01-source.zip">Quicktrail 2.01.01 source code (ZIP)</a></p>
           <dl class="versions">
+            <div><dt>2.01.01</dt><dd><strong>Discord community &amp; feedback popup + Settings banner</strong>Adds a one-time account-wide Discord community and feedback popup after login (waiting cleanly for first-time Character Setup and pausing safely for combat, death/recovery, and flights) plus a matching <strong>We Value Your Feedback</strong> banner right at the top of <code>/qtrail</code> Settings with a one-click copyable invite link and <code>/qtrail discord</code> to reopen the popup anytime.</dd></div>
             <div><dt>2.01.00</dt><dd><strong>Active timed-quest priority</strong>Detects active timed quests live via <code>C_QuestLog.GetTimeAllowed()</code> and from QuestieDB timer objectives (such as <em>Scalding Mornbrew Delivery</em>, <em>Grace of An’she and Mu’sha</em>, <em>A Hunter’s Boast</em>, <em>A Hunter’s Challenge</em>, and <em>MacKreel’s Moonshine</em>), immediately prioritizing active timed turn-ins and objectives ahead of unrelated nearby hunts, roadside pickups, and Speed Run shortcuts across both Dynamic mode and Speed Run, with a gold <code>TIMED</code> badge on the guide card.</dd></div>
             <div><dt>2.0.4</dt><dd><strong>Passive quest-tool button guard &amp; full 3-step Powering the Pylons guidance</strong>Requires a real item spell (<code>C_Item.GetItemSpell</code>) before showing prerequisite tools or extra supplies on the clickable quick-use button and suppresses premature <code>sourceItemId</code> buttons while gathering reagents, so passive bag tools like <em>Mana Sieve</em> never appear as dead buttons. Also maps <em>Coalesced Mana Crystal</em> to <em>Unstable Mana Rifts</em> in Shen’dralas (<code>4/4</code> per pylon with clear on-card instructions) so <em>Powering the Pylons</em> flows cleanly from Mana Sieve → Unstable Mana Rifts → Western &amp; Eastern Pylons.</dd></div>
             <div><dt>2.0.3</dt><dd><strong>Multi-stage reagent ordering, guarded outdoor object safety, full same-zone progress, Shen’dralas border &amp; combat-lockdown fix</strong>Automatically orders collectible prerequisite item objectives ahead of dependent object/interact objectives on multi-stage quests (such as <em>Powering the Pylons</em>, <em>Test Your Theory</em>, and <em>Traditions of the Bluff</em>) across both Dynamic and Speed Run, swaps the quick-use item button to the gathering tool (e.g., <em>Mana Sieve</em>) until crafted reagents (<em>Coalesced Mana Crystal</em>) are in your bags, and auto-repairs saved visits on reload. Also holds hostile-guarded outdoor world-object pickups and turn-ins (like <em>Wrecked Row Boat</em> for <em>The Missing Courier</em>) until safe for your Combat Difficulty, chains same-zone lookahead across all remaining planned batches so side-area counters stay rock-solid from step 1 through loading screens and batch transitions, adds the open <em>Desolace ↔ Shen’dralas</em> border to eliminate bogus Hearthstone detours, and guards HUD resizing/placement during combat to stop <code>Interface action failed because of an AddOn</code> errors.</dd></div>
@@ -422,11 +427,12 @@
           </dl>
         </section>
         <section id="feedback">
-          <h2>Feedback</h2>
-          <p>Found a missing flight path or a quest that sends you in circles? Include the Quicktrail and QuestieDB versions from <code>/qtrail about</code>, your level, faction, zone, and what you expected to happen.</p>
-          <p><strong>Reports are public.</strong> Leave out character names, account details, and saved files. Crop screenshots to remove chat and names.</p>
+          <h2>Community &amp; Feedback</h2>
+          <p>We truly value your feedback! Join our Discord community to share your experiences, suggestions, feature requests, and any bugs you discover — or grab the invite link anytime right at the top of <code>/qtrail</code> settings (or with <code>/qtrail discord</code>).</p>
+          <p>Found a missing flight path or a quest that sends you in circles? Include the Quicktrail and QuestieDB versions from <code>/qtrail about</code>, your level, faction, zone, and what you expected to happen. <strong>GitHub reports are public</strong> — leave out character names, account details, and saved files.</p>
           <div class="actions">
-            <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/issues/new">Send feedback on GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a class="button" href="https://discord.gg/HKuJZwWsgz" rel="noreferrer">Join our Discord <svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a href="https://github.com/elzixindustries/quicktrail-guide/issues/new">Report on GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
             <a href="https://github.com/elzixindustries/quicktrail-guide/issues">Browse issues</a>
           </div>
         </section>
