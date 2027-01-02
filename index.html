@@ -41,11 +41,11 @@
         <h1>Quicktrail</h1>
         <p>A free 1–60 solo speed leveling, dynamic questing, and talent build guide. Highly optimized routes, live talent highlighting, smart Hearthstone use, and three layouts.</p>
         <div class="actions">
-          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.0.1/Quicktrail-2.0.1.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
+          <a class="button" href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.0.3/Quicktrail-2.0.3.zip" aria-describedby="download-details"><svg aria-hidden="true"><use href="#download-icon"/></svg> Download Quicktrail</a>
           <a class="button donate" href="https://paypal.me/waynesteiner1" rel="noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg> Donate with PayPal <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="edition" id="download-details">
-          <span><a href="#updates" aria-label="What’s new in Quicktrail 2.0.1">v2.0.1</a> · ZIP · 1.4 MB</span>
+          <span><a href="#updates" aria-label="What’s new in Quicktrail 2.0.3">v2.0.3</a> · ZIP · 1.4 MB</span>
           <a href="#guide">Requires QuestieDB</a>
         </div>
       </div>
@@ -226,7 +226,7 @@
       <article>
         <section id="guide">
           <h2>Getting started</h2>
-          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.0.1/Quicktrail-2.0.1.zip">Download Quicktrail 2.0.1</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
+          <p class="lead"><a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.0.3/Quicktrail-2.0.3.zip">Download Quicktrail 2.0.3</a> and install QuestieDB alongside it. You’ll need both addons to start guiding.</p>
           <ol class="steps">
             <li>
               <h3>Install QuestieDB for Forever</h3>
@@ -358,8 +358,9 @@
         </section>
         <section id="updates">
           <h2>Updates</h2>
-          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v2.0.1">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.0.1/Quicktrail-2.0.1-source.zip">Quicktrail 2.0.1 source code (ZIP)</a></p>
+          <p><a href="https://github.com/elzixindustries/quicktrail-guide/releases/tag/v2.0.3">Release notes</a> · <a href="https://github.com/elzixindustries/quicktrail-guide/releases/download/v2.0.3/Quicktrail-2.0.3-source.zip">Quicktrail 2.0.3 source code (ZIP)</a></p>
           <dl class="versions">
+            <div><dt>2.0.3</dt><dd><strong>Multi-stage reagent ordering, guarded outdoor object safety, full same-zone progress, Shen’dralas border &amp; combat-lockdown fix</strong>Automatically orders collectible prerequisite item objectives ahead of dependent object/interact objectives on multi-stage quests (such as <em>Powering the Pylons</em>, <em>Test Your Theory</em>, and <em>Traditions of the Bluff</em>) across both Dynamic and Speed Run, swaps the quick-use item button to the gathering tool (e.g., <em>Mana Sieve</em>) until crafted reagents (<em>Coalesced Mana Crystal</em>) are in your bags, and auto-repairs saved visits on reload. Also holds hostile-guarded outdoor world-object pickups and turn-ins (like <em>Wrecked Row Boat</em> for <em>The Missing Courier</em>) until safe for your Combat Difficulty, chains same-zone lookahead across all remaining planned batches so side-area counters stay rock-solid from step 1 through loading screens and batch transitions, adds the open <em>Desolace ↔ Shen’dralas</em> border to eliminate bogus Hearthstone detours, and guards HUD resizing/placement during combat to stop <code>Interface action failed because of an AddOn</code> errors.</dd></div>
             <div><dt>2.0.1</dt><dd><strong>Expiring full-XP hub weighting &amp; next-chapter Hearthstone bind prompts</strong>Gives a modest preference strictly to real multi-quest combat hubs (4+ quests, or 3+ unlocking 5+) in the expiring full-XP window (2–5 levels below you) so full-XP hubs are cleared before turning green/gray without chasing 1–3 random strays. Also prompts you to bind your Hearthstone right away when arriving at your next chapter’s hub (such as Feathermoon Stronghold for <code>To Ch. 10</code>) even while your Hearthstone is still on cooldown.</dd></div>
             <div><dt>2.0.0</dt><dd><strong>Hub turn-in &amp; shared-camp sub-hub bundling, continuous zone progress, clean chapter graduation &amp; anti-stutter performance overhaul</strong>Bundles ready town turn-ins with waiting pickups at the same hub (running turn-ins first before pickups instead of stopping at an isolated <code>1/1</code> turn-in), pulls in shared-camp quests from a batch’s turn-in sub-hub and groups en-route pickups ahead of field stops to eliminate redundant double-laps (cutting another 2.4h / 13,230 yd on Alliance and 0.7h / 4,516 yd on Horde 1–60 benchmarks), keeps side-area progress counters climbing continuously across consecutive loops in the same zone instead of resetting to <code>1/N</code>, and graduates finished-chapter bridges straight into the next chapter as soon as you reach its level gate. Also eliminates in-game pauses with 150× faster per-class supply vendor lookups, per-map lazy hostile-camp indexing with bounding boxes, multi-context travel caching that survives looted copper and mounting/dismounting, combat/GCD event filtering, and leaner regional candidate caching.</dd></div>
             <div><dt>1.68.5</dt><dd><strong>Live side-area progress counters &amp; progress bar</strong>Displays each regional bridge or Optional Subarea’s own <code>step/total</code> counter directly in the guide header across Classic, Sleek, and Split layouts (e.g., <code>To Ch. 9 • Dustwallow Marsh 2/6</code> or <code>Optional • Shimmering Flats 3/12</code>, with overflow-safe shortening on long zone names), drives the top progress bar from <code>0% → 100%</code> across that side area’s steps, updates the inline Optional row with live step counts, and shows both side-area and saved-chapter progress in the chapter tooltip.</dd></div>
